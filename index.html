@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./leaflet.css">
+  <script src="./leaflet.js"></script>
+  <title>Shapiyev Family Genealogy / Генеалогия семьи Шапиевых</title>
+  <style>
+    html, body { margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; }
+    #boot-status { padding: 24px; text-align: center; color: #666; }
+  </style>
+</head>
+<body>
+  <div id="root"><div id="boot-status">Загрузка… / Loading…</div></div>
+  <noscript>Для просмотра генеалогического древа включите JavaScript. / Please enable JavaScript to view the family tree.</noscript>
+  <script type="module">
+    // Standalone GitHub Pages mirror of the family genealogy page.
+    // All images are bundled locally in ./assets/ and handed to the page runtime as blob: URLs.
+    const ASSETS = [
+      "chokh-p207-shapi.png",
+      "chokh-p344-ismail.png",
+      "chokh-p345-family-1929.png",
+      "chokh-p347-mursali-1916.png",
+      "dag-pravda-1941-n5-murilov.png",
+      "dag-pravda-1944-n250-murilov.png",
+      "dag-russkiy-invalid-1844-maklach-gazi.png",
+      "murilov-muslim-cavalry-squadron-moypolk.jpg",
+      "murilov-muslim-portrait-moypolk.jpg",
+      "murilov-muslim-young-1418.jpg",
+      "nikishov-sergey-wwii.jpg",
+      "ya-nikeshov-1899-lazar-scan60.png",
+      "ya-nikeshov-1913-antonida-copy-scan29.png",
+      "ya-nikeshov-1913-scan23.png",
+      "ya-nikeshov-1914-vasily-scan50.png",
+      "ya-nikeshov-1915-tatyana-scan70.png",
+      "ya-nikeshov-1925-zinaida-scan32.png",
+      "ya-nikeshov-1925-zinaida-scan33.png",
+      "ya-nikeshova-1924-informant-scan477.png",
+      "ya-nikishov-1896-ivan-scan129.png"
+    ];
+    window.__mirrorAssets = {};
+    window.__mirrorMissing = [];
+    const state = new Map();
+    state.set("assets", window.__mirrorAssets);
+    window.__cursorCanvas = window.__cursorCanvas || {};
+    window.__cursorCanvas.state = state;
+
+    async function loadAssets() {
+      await Promise.all(ASSETS.map(async (name) => {
+        try {
+          const res = await fetch("./assets/" + name);
+          if (!res.ok) throw new Error("HTTP " + res.status);
+          const blob = await res.blob();
+          window.__mirrorAssets[name] = URL.createObjectURL(blob);
+        } catch (e) {
+          window.__mirrorMissing.push(name + ": " + String(e));
+        }
+      }));
+    }
+
+    try {
+      await loadAssets();
+      const { mountCanvas } = await import("./runtime.js");
+      await mountCanvas("./app.js");
+      window.__mirrorMounted = true;
+    } catch (e) {
+      const el = document.getElementById("boot-status");
+      if (el) el.textContent = "Не удалось загрузить страницу / Could not load the page: " + String(e);
+      throw e;
+    }
+  </script>
+</body>
+</html>
