@@ -82,8 +82,8 @@ const PEOPLE = [
     status: "verified",
     source: { en: "Takhnaeva (2010), pp. 344\u2013350, 367 & Ancestry", ru: "\u0422\u0430\u0445\u043D\u0430\u0435\u0432\u0430 (2010), \u0441. 344\u2013350, 367 \u0438 Ancestry" },
     facts: {
-      en: "Co-proprietor of the Novorossiysk\u2013Tuapse postal road ('Br. Is. i Mur. Shapi-ogly'). Employed 18 Chokh otkhodniki, bought 500\u2013600 horses/year in Kirgizia, and authored the 15 July 1919 Avar vasigat (will). Murilov surname remains an unverified hypothesis.",
-      ru: "\u0421\u043E\u0434\u0435\u0440\u0436\u0430\u0442\u0435\u043B\u044C \u043F\u043E\u0447\u0442\u043E\u0432\u043E\u0433\u043E \u0442\u0440\u0430\u043A\u0442\u0430 \u041D\u043E\u0432\u043E\u0440\u043E\u0441\u0441\u0438\u0439\u0441\u043A\u2013\u0422\u0443\u0430\u043F\u0441\u0435 (\xAB\u0411\u0440. \u0418\u0441. \u0438 \u041C\u0443\u0440. \u0428\u0430\u043F\u0438-\u043E\u0433\u043B\u044B\xBB). \u0423 \u043D\u0435\u0433\u043E \u0440\u0430\u0431\u043E\u0442\u0430\u043B\u0438 18 \u0447\u043E\u0445\u0446\u0435\u0432-\u043E\u0442\u0445\u043E\u0434\u043D\u0438\u043A\u043E\u0432, \u0437\u0430\u043A\u0443\u043F\u0430\u043B 500\u2013600 \u043B\u043E\u0448\u0430\u0434\u0435\u0439 \u0432 \u0433\u043E\u0434 \u0432 \u041A\u0438\u0440\u0433\u0438\u0437\u0438\u0438. \u0410\u0432\u0442\u043E\u0440 \u0430\u0432\u0430\u0440\u0441\u043A\u043E\u0433\u043E \u0432\u0430\u0441\u0438\u0433\u0430\u0442\u0430 \u043E\u0442 15.07.1919. \u0424\u0430\u043C\u0438\u043B\u0438\u044F \u041C\u0443\u0440\u0438\u043B\u043E\u0432 \u2014 \u043D\u0435\u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043D\u043D\u0430\u044F \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430."
+      en: "Married twice (confirmed by Grisha, 27 Dec 2026): his daughter Muminat is from his first marriage; his second marriage, to Zhavadat (Dzhavadad) Kaziyeva, produced his son Shapi. Co-proprietor of the Novorossiysk\u2013Tuapse postal road ('Br. Is. i Mur. Shapi-ogly'). Employed 18 Chokh otkhodniki, bought 500\u2013600 horses/year in Kirgizia, and authored the 15 July 1919 Avar vasigat (will). Murilov surname remains an unverified hypothesis.",
+      ru: "\u0411\u044B\u043B \u0436\u0435\u043D\u0430\u0442 \u0434\u0432\u0430\u0436\u0434\u044B (\u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u043E \u0413\u0440\u0438\u0448\u0435\u0439, 27.12.2026): \u0434\u043E\u0447\u044C \u041C\u0443\u043C\u0438\u043D\u0430\u0442 \u2014 \u043E\u0442 \u043F\u0435\u0440\u0432\u043E\u0433\u043E \u0431\u0440\u0430\u043A\u0430; \u043E\u0442 \u0432\u0442\u043E\u0440\u043E\u0433\u043E \u0431\u0440\u0430\u043A\u0430, \u0441 \u0416\u0430\u0432\u0430\u0434\u0430\u0442 (\u0414\u0436\u0430\u0432\u0430\u0434\u0430\u0434) \u041A\u0430\u0437\u0438\u0435\u0432\u043E\u0439, \u0440\u043E\u0434\u0438\u043B\u0441\u044F \u0441\u044B\u043D \u0428\u0430\u043F\u0438. \u0421\u043E\u0434\u0435\u0440\u0436\u0430\u0442\u0435\u043B\u044C \u043F\u043E\u0447\u0442\u043E\u0432\u043E\u0433\u043E \u0442\u0440\u0430\u043A\u0442\u0430 \u041D\u043E\u0432\u043E\u0440\u043E\u0441\u0441\u0438\u0439\u0441\u043A\u2013\u0422\u0443\u0430\u043F\u0441\u0435 (\xAB\u0411\u0440. \u0418\u0441. \u0438 \u041C\u0443\u0440. \u0428\u0430\u043F\u0438-\u043E\u0433\u043B\u044B\xBB). \u0423 \u043D\u0435\u0433\u043E \u0440\u0430\u0431\u043E\u0442\u0430\u043B\u0438 18 \u0447\u043E\u0445\u0446\u0435\u0432-\u043E\u0442\u0445\u043E\u0434\u043D\u0438\u043A\u043E\u0432, \u0437\u0430\u043A\u0443\u043F\u0430\u043B 500\u2013600 \u043B\u043E\u0448\u0430\u0434\u0435\u0439 \u0432 \u0433\u043E\u0434 \u0432 \u041A\u0438\u0440\u0433\u0438\u0437\u0438\u0438. \u0410\u0432\u0442\u043E\u0440 \u0430\u0432\u0430\u0440\u0441\u043A\u043E\u0433\u043E \u0432\u0430\u0441\u0438\u0433\u0430\u0442\u0430 \u043E\u0442 15.07.1919. \u0424\u0430\u043C\u0438\u043B\u0438\u044F \u041C\u0443\u0440\u0438\u043B\u043E\u0432 \u2014 \u043D\u0435\u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043D\u043D\u0430\u044F \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430."
     },
     portrait: "asset:chokh-p344-ismail.png",
     portraitRatio: "1211/1329",
@@ -195,13 +195,17 @@ const PEOPLE = [
     id: "I102634642037",
     gen: 4,
     branch: "kapralov",
-    name: { en: "Grigoriy Yegorovich Kapralov", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432" },
-    shortName: { en: "G. Ye. Kapralov", ru: "\u0413. \u0415. \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432" },
+    name: { en: "Grigoriy Yegorovich Kapralov (later Fedulov)", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (\u0437\u0430\u0442\u0435\u043C \u0424\u0435\u0434\u0443\u043B\u043E\u0432)" },
+    shortName: { en: "G. Ye. Kapralov (Fedulov)", ru: "\u0413. \u0415. \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (\u0424\u0435\u0434\u0443\u043B\u043E\u0432)" },
     relation: { en: "Paternal great-grandfather", ru: "\u041F\u0440\u0430\u0434\u0435\u0434 \u043F\u043E \u043E\u0442\u0446\u0443 (\u043B\u0438\u043D\u0438\u044F \u0431\u0430\u0431\u0443\u0448\u043A\u0438)" },
     dates: { en: "1888 \u2013 Aug 1971", ru: "1888 \u2013 \u0430\u0432\u0433. 1971" },
-    places: { en: "Kuchki, Vladimir Oblast", ru: "\u041A\u0443\u0447\u043A\u0438, \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u0430\u044F \u043E\u0431\u043B." },
-    status: "tree",
-    source: { en: "Ancestry Tree (I102634642037)", ru: "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry (I102634642037)" },
+    places: { en: "Kuchki, Yuryev-Polsky district, Vladimir Oblast", ru: "\u0441. \u041A\u0443\u0447\u043A\u0438, \u042E\u0440\u044C\u0435\u0432-\u041F\u043E\u043B\u044C\u0441\u043A\u0438\u0439 \u0440-\u043D, \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u0430\u044F \u043E\u0431\u043B." },
+    status: "family",
+    source: { en: "Ancestry Tree (I102634642037); Grisha (27 Dec 2026): born Kapralov, later changed his surname to Fedulov; Orekhovo metric books 1907\u20131917 (Yandex Archive)", ru: "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry (I102634642037); \u0413\u0440\u0438\u0448\u0430 (27.12.2026): \u0440\u043E\u0434\u0438\u043B\u0441\u044F \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u044B\u043C, \u0437\u0430\u0442\u0435\u043C \u0441\u043C\u0435\u043D\u0438\u043B \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u043D\u0430 \u0424\u0435\u0434\u0443\u043B\u043E\u0432; \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u043A\u043D\u0438\u0433\u0438 \u0441. \u041E\u0440\u0435\u0445\u043E\u0432\u043E 1907\u20131917 (\u042F\u043D\u0434\u0435\u043A\u0441 \u0410\u0440\u0445\u0438\u0432)" },
+    facts: {
+      en: "Born Kapralov; at some point he changed his own surname to Fedulov (Grisha, 27 Dec 2026), which is why his wife and daughter Vera bore the surname Fedulov(a). Records under Fedulov: the metric books of the Nativity of the Virgin church, s. Orekhovo (later Orekhovo-Zuyevo), 1907\u20131917, name \xAB\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0413\u0435\u043E\u0440\u0433\u0438\u0435\u0432/\u0415\u0433\u043E\u0440\u043E\u0432 \u0424\u0435\u0434\u0443\u043B\u043E\u0432, \u043A\u0440\u0435\u0441\u0442\u044C\u044F\u043D\u0438\u043D \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u043E\u0439 \u0433\u0443\u0431\u0435\u0440\u043D\u0438\u0438, \u042E\u0440\u044C\u0435\u0432\u0441\u043A\u043E\u0433\u043E \u0443\u0435\u0437\u0434\u0430, \u0418\u043B\u044C\u0438\u043D\u0441\u043A\u043E\u0439 \u0432\u043E\u043B\u043E\u0441\u0442\u0438, \u0441\u0435\u043B\u0430 \u041A\u0443\u0447\u043A\u0438\xBB and his wife \xAB\u0418\u0440\u0438\u043D\u0430 \u0418\u043E\u0430\u043D\u043D\u043E\u0432\u0430\xBB. In 1907 a son, Georgiy, was born to them (TsGAMO f. 18I op. 1 d. 25, scan 559). Other entries: 1909, 1910, 1915 and 1917 deaths of children; 1910 and 1915 births; 1913 and 1914 as godfather. In 1910 he is described as on active military service, and later as a reservist. These are Yandex Archive OCR snippets; the scans have not yet been read in full. Birth village: s. Kuchki, Ilyinskaya volost, Yuryevsky uyezd, Vladimir guberniya; parish of the St. Michael the Archangel (Mikhailo-Arkhangelskaya) church. GAVO metric-book index: no book for this parish is listed for 1864\u20131894, so the 1888 birth entry has no shelf mark yet. The nearest listed books are 1863 (GAVO f. 556 op. 6 d. 102, ff. 255\u2013278) and 1895 (GAVO f. 590 op. 14 d. 3, ff. 168\u2013197). 1858 revision lists for Kuchki: GAVO f. 301 op. 5 d. 869, ff. 219\u2013257 (scanned) and f. 800 op. 1 d. 549, ff. 546v\u2013582. WWII: the only exact-name hit, Grigoriy Yegorovich Kapralov born 1907 (poisk.re/loss/2863697), is probably a different man. No WWI record found.",
+      ru: "\u0420\u043E\u0434\u0438\u043B\u0441\u044F \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u044B\u043C; \u0432 \u043A\u0430\u043A\u043E\u0439-\u0442\u043E \u043C\u043E\u043C\u0435\u043D\u0442 \u0441\u0430\u043C \u0441\u043C\u0435\u043D\u0438\u043B \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u043D\u0430 \u0424\u0435\u0434\u0443\u043B\u043E\u0432 (\u0413\u0440\u0438\u0448\u0430, 27.12.2026), \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u0435\u0433\u043E \u0436\u0435\u043D\u0430 \u0438 \u0434\u043E\u0447\u044C \u0412\u0435\u0440\u0430 \u043D\u043E\u0441\u0438\u043B\u0438 \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u0424\u0435\u0434\u0443\u043B\u043E\u0432(\u0430). \u0417\u0430\u043F\u0438\u0441\u0438 \u043F\u043E\u0434 \u0444\u0430\u043C\u0438\u043B\u0438\u0435\u0439 \u0424\u0435\u0434\u0443\u043B\u043E\u0432: \u0432 \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0445 \u043A\u043D\u0438\u0433\u0430\u0445 \u0411\u043E\u0433\u043E\u0440\u043E\u0434\u0438\u0446\u0435-\u0420\u043E\u0436\u0434\u0435\u0441\u0442\u0432\u0435\u043D\u0441\u043A\u043E\u0439 \u0446\u0435\u0440\u043A\u0432\u0438 \u0441. \u041E\u0440\u0435\u0445\u043E\u0432\u043E (\u043F\u043E\u0437\u0434\u043D\u0435\u0435 \u041E\u0440\u0435\u0445\u043E\u0432\u043E-\u0417\u0443\u0435\u0432\u043E) \u0437\u0430 1907\u20131917 \u0433\u0433. \u043D\u0430\u0437\u0432\u0430\u043D\u044B \xAB\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0413\u0435\u043E\u0440\u0433\u0438\u0435\u0432/\u0415\u0433\u043E\u0440\u043E\u0432 \u0424\u0435\u0434\u0443\u043B\u043E\u0432, \u043A\u0440\u0435\u0441\u0442\u044C\u044F\u043D\u0438\u043D \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u043E\u0439 \u0433\u0443\u0431\u0435\u0440\u043D\u0438\u0438, \u042E\u0440\u044C\u0435\u0432\u0441\u043A\u043E\u0433\u043E \u0443\u0435\u0437\u0434\u0430, \u0418\u043B\u044C\u0438\u043D\u0441\u043A\u043E\u0439 \u0432\u043E\u043B\u043E\u0441\u0442\u0438, \u0441\u0435\u043B\u0430 \u041A\u0443\u0447\u043A\u0438\xBB \u0438 \u0435\u0433\u043E \u0436\u0435\u043D\u0430 \xAB\u0418\u0440\u0438\u043D\u0430 \u0418\u043E\u0430\u043D\u043D\u043E\u0432\u0430\xBB. \u0412 1907 \u0433. \u0443 \u043D\u0438\u0445 \u0440\u043E\u0434\u0438\u043B\u0441\u044F \u0441\u044B\u043D \u0413\u0435\u043E\u0440\u0433\u0438\u0439 (\u0426\u0413\u0410\u041C\u041E \u0444. 18\u0418 \u043E\u043F. 1 \u0434. 25, \u0441\u043A\u0430\u043D 559). \u0414\u0440\u0443\u0433\u0438\u0435 \u0437\u0430\u043F\u0438\u0441\u0438: \u0441\u043C\u0435\u0440\u0442\u0438 \u0434\u0435\u0442\u0435\u0439 \u0432 1909, 1910, 1915 \u0438 1917 \u0433\u0433.; \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u044F \u0432 1910 \u0438 1915 \u0433\u0433.; \u043A\u0440\u0451\u0441\u0442\u043D\u044B\u0439 \u043E\u0442\u0435\u0446 \u0432 1913 \u0438 1914 \u0433\u0433. \u0412 1910 \u0433. \u043E\u043D \u0443\u043A\u0430\u0437\u0430\u043D \u043A\u0430\u043A \u0441\u043E\u0441\u0442\u043E\u044F\u0449\u0438\u0439 \u043D\u0430 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u043E\u0439 \u0432\u043E\u0435\u043D\u043D\u043E\u0439 \u0441\u043B\u0443\u0436\u0431\u0435, \u043F\u043E\u0437\u0436\u0435 \u2014 \u043A\u0430\u043A \u0437\u0430\u043F\u0430\u0441\u043D\u044B\u0439 \u043D\u0438\u0436\u043D\u0438\u0439 \u0447\u0438\u043D. \u042D\u0442\u043E \u0440\u0430\u0441\u043F\u043E\u0437\u043D\u0430\u043D\u043D\u044B\u0435 \u0444\u0440\u0430\u0433\u043C\u0435\u043D\u0442\u044B \u042F\u043D\u0434\u0435\u043A\u0441 \u0410\u0440\u0445\u0438\u0432\u0430; \u0441\u0430\u043C\u0438 \u0441\u043A\u0430\u043D\u044B \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0435\u0449\u0451 \u043D\u0435 \u043F\u0440\u043E\u0447\u0438\u0442\u0430\u043D\u044B. \u041C\u0435\u0441\u0442\u043E \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u044F: \u0441. \u041A\u0443\u0447\u043A\u0438, \u0418\u043B\u044C\u0438\u043D\u0441\u043A\u0430\u044F \u0432\u043E\u043B\u043E\u0441\u0442\u044C, \u042E\u0440\u044C\u0435\u0432\u0441\u043A\u0438\u0439 \u0443\u0435\u0437\u0434, \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u0430\u044F \u0433\u0443\u0431\u0435\u0440\u043D\u0438\u044F; \u043F\u0440\u0438\u0445\u043E\u0434 \u041C\u0438\u0445\u0430\u0438\u043B\u043E-\u0410\u0440\u0445\u0430\u043D\u0433\u0435\u043B\u044C\u0441\u043A\u043E\u0439 \u0446\u0435\u0440\u043A\u0432\u0438. \u0423\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u044C \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0445 \u043A\u043D\u0438\u0433 \u0413\u0410\u0412\u041E: \u0437\u0430 1864\u20131894 \u0433\u0433. \u043A\u043D\u0438\u0433\u0438 \u044D\u0442\u043E\u0433\u043E \u043F\u0440\u0438\u0445\u043E\u0434\u0430 \u043D\u0435 \u0443\u043A\u0430\u0437\u0430\u043D\u044B, \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u0430\u0440\u0445\u0438\u0432\u043D\u044B\u0439 \u0448\u0438\u0444\u0440 \u0437\u0430\u043F\u0438\u0441\u0438 \u043E \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0438 1888 \u0433. \u043F\u043E\u043A\u0430 \u043D\u0435 \u0443\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D. \u0411\u043B\u0438\u0436\u0430\u0439\u0448\u0438\u0435 \u0443\u043A\u0430\u0437\u0430\u043D\u043D\u044B\u0435 \u043A\u043D\u0438\u0433\u0438: 1863 \u0433. (\u0413\u0410\u0412\u041E \u0444. 556 \u043E\u043F. 6 \u0434. 102, \u043B\u043B. 255\u2013278) \u0438 1895 \u0433. (\u0413\u0410\u0412\u041E \u0444. 590 \u043E\u043F. 14 \u0434. 3, \u043B\u043B. 168\u2013197). \u0420\u0435\u0432\u0438\u0437\u0441\u043A\u0438\u0435 \u0441\u043A\u0430\u0437\u043A\u0438 1858 \u0433. \u043F\u043E \u0441. \u041A\u0443\u0447\u043A\u0438: \u0413\u0410\u0412\u041E \u0444. 301 \u043E\u043F. 5 \u0434. 869, \u043B\u043B. 219\u2013257 (\u043E\u0446\u0438\u0444\u0440\u043E\u0432\u0430\u043D\u043E) \u0438 \u0444. 800 \u043E\u043F. 1 \u0434. 549, \u043B\u043B. 546\u043E\u0431.\u2013582. \u0412\u041E\u0412: \u0435\u0434\u0438\u043D\u0441\u0442\u0432\u0435\u043D\u043D\u043E\u0435 \u0442\u043E\u0447\u043D\u043E\u0435 \u0441\u043E\u0432\u043F\u0430\u0434\u0435\u043D\u0438\u0435 \u2014 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 \u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 1907 \u0433. \u0440. (poisk.re/loss/2863697) \u2014 \u0432\u0435\u0440\u043E\u044F\u0442\u043D\u043E, \u0434\u0440\u0443\u0433\u043E\u0439 \u0447\u0435\u043B\u043E\u0432\u0435\u043A. \u0417\u0430\u043F\u0438\u0441\u0435\u0439 \u043E \u041F\u0435\u0440\u0432\u043E\u0439 \u043C\u0438\u0440\u043E\u0432\u043E\u0439 \u0432\u043E\u0439\u043D\u0435 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u043E."
+    },
     spouseId: "I102634642133",
     children: ["I102623795741"]
   },
@@ -216,6 +220,10 @@ const PEOPLE = [
     places: { en: "Ryazan Oblast", ru: "\u0420\u044F\u0437\u0430\u043D\u0441\u043A\u0430\u044F \u043E\u0431\u043B." },
     status: "tree",
     source: { en: "Ancestry Tree (I102634642133)", ru: "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry (I102634642133)" },
+    facts: {
+      en: "Her husband Grigoriy Yegorovich was born Kapralov and later changed his surname to Fedulov (Grisha, 27 Dec 2026). The Orekhovo metric books of 1907\u20131916 record \xAB\u0418\u0440\u0438\u043D\u0430 \u0418\u043E\u0430\u043D\u043D\u043E\u0432\u0430 (\u0418\u0432\u0430\u043D\u043E\u0432\u0430) \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u0430, \u043A\u0440\u0435\u0441\u0442\u044C\u044F\u043D\u0441\u043A\u0430\u044F \u0436\u0435\u043D\u0430 \u2026 \u0441\u0435\u043B\u0430 \u041A\u0443\u0447\u043A\u0438\xBB as a godmother, and the 1907 birth of son Georgiy names her as the wife of Grigoriy Georgiev Fedulov. A Fedulov family of s. Kuchki is also recorded there: Evfimiy Georgiev Fedulov and his daughter Anna Evfimieva. Evfimiy may have been Grigoriy's brother (hypothesis).",
+      ru: "\u0415\u0451 \u043C\u0443\u0436 \u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u0440\u043E\u0434\u0438\u043B\u0441\u044F \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u044B\u043C \u0438 \u043F\u043E\u0437\u0436\u0435 \u0441\u043C\u0435\u043D\u0438\u043B \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u043D\u0430 \u0424\u0435\u0434\u0443\u043B\u043E\u0432 (\u0413\u0440\u0438\u0448\u0430, 27.12.2026). \u0412 \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0445 \u043A\u043D\u0438\u0433\u0430\u0445 \u0441. \u041E\u0440\u0435\u0445\u043E\u0432\u043E 1907\u20131916 \u0433\u0433. \xAB\u0418\u0440\u0438\u043D\u0430 \u0418\u043E\u0430\u043D\u043D\u043E\u0432\u0430 (\u0418\u0432\u0430\u043D\u043E\u0432\u0430) \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u0430, \u043A\u0440\u0435\u0441\u0442\u044C\u044F\u043D\u0441\u043A\u0430\u044F \u0436\u0435\u043D\u0430 \u2026 \u0441\u0435\u043B\u0430 \u041A\u0443\u0447\u043A\u0438\xBB \u0437\u0430\u043F\u0438\u0441\u0430\u043D\u0430 \u043A\u0440\u0451\u0441\u0442\u043D\u043E\u0439 \u043C\u0430\u0442\u0435\u0440\u044C\u044E, \u0430 \u0432 \u0437\u0430\u043F\u0438\u0441\u0438 \u043E \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0438 \u0441\u044B\u043D\u0430 \u0413\u0435\u043E\u0440\u0433\u0438\u044F 1907 \u0433. \u043E\u043D\u0430 \u043D\u0430\u0437\u0432\u0430\u043D\u0430 \u0436\u0435\u043D\u043E\u0439 \u0413\u0440\u0438\u0433\u043E\u0440\u0438\u044F \u0413\u0435\u043E\u0440\u0433\u0438\u0435\u0432\u0430 \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u0430. \u0422\u0430\u043C \u0436\u0435 \u0443\u043F\u043E\u043C\u0438\u043D\u0430\u0435\u0442\u0441\u044F \u0441\u0435\u043C\u044C\u044F \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u044B\u0445 \u0438\u0437 \u0441. \u041A\u0443\u0447\u043A\u0438: \u0415\u0432\u0444\u0438\u043C\u0438\u0439 \u0413\u0435\u043E\u0440\u0433\u0438\u0435\u0432 \u0424\u0435\u0434\u0443\u043B\u043E\u0432 \u0438 \u0435\u0433\u043E \u0434\u043E\u0447\u044C \u0410\u043D\u043D\u0430 \u0415\u0432\u0444\u0438\u043C\u0438\u0435\u0432\u0430. \u0412\u043E\u0437\u043C\u043E\u0436\u043D\u043E, \u0415\u0432\u0444\u0438\u043C\u0438\u0439 \u0431\u044B\u043B \u0431\u0440\u0430\u0442\u043E\u043C \u0413\u0440\u0438\u0433\u043E\u0440\u0438\u044F (\u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430)."
+    },
     spouseId: "I102634642037",
     children: ["I102623795741"]
   },
@@ -1299,7 +1307,7 @@ const PLACES = [
       en: "Birthplace of paternal great-grandfather Grigoriy Yegorovich Kapralov (1888\u20131971).",
       ru: "\u041C\u0435\u0441\u0442\u043E \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u044F \u043F\u0440\u0430\u0434\u0435\u0434\u0430 \u043F\u043E \u043E\u0442\u0446\u0443 \u0413\u0440\u0438\u0433\u043E\u0440\u0438\u044F \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447\u0430 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u0430 (1888\u20131971)."
     },
-    people: { en: "Grigoriy Yegorovich Kapralov (1888\u20131971)", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (1888\u20131971)" }
+    people: { en: "Grigoriy Yegorovich Kapralov (later Fedulov) (1888\u20131971)", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (\u0437\u0430\u0442\u0435\u043C \u0424\u0435\u0434\u0443\u043B\u043E\u0432) (1888\u20131971)" }
   },
   {
     id: "drezna",
@@ -1740,7 +1748,7 @@ const REL_PEOPLE = [
     place: { en: "Chokh \u2192 Novorossiysk", ru: "\u0427\u043E\u0445 \u2192 \u041D\u043E\u0432\u043E\u0440\u043E\u0441\u0441\u0438\u0439\u0441\u043A" },
     relation: { en: "Paternal great-grandfather", ru: "\u041F\u0440\u0430\u0434\u0435\u0434 \u043F\u043E \u043E\u0442\u0446\u0443" },
     source: { en: "Takhnaeva (2010), pp. 344\u2013345, 349\u2013350; Ancestry tree (as Murilov*)", ru: "\u0422\u0430\u0445\u043D\u0430\u0435\u0432\u0430 (2010), \u0441. 344\u2013345, 349\u2013350; \u0434\u0435\u0440\u0435\u0432\u043E Ancestry (\u043A\u0430\u043A \u041C\u0443\u0440\u0438\u043B\u043E\u0432*)" },
-    note: { en: "Married twice. His daughter Muminat is from his first marriage; his son Shapi is from his marriage to Zhavad.", ru: "\u0411\u044B\u043B \u0436\u0435\u043D\u0430\u0442 \u0434\u0432\u0430\u0436\u0434\u044B. \u0414\u043E\u0447\u044C \u041C\u0443\u043C\u0438\u043D\u0430\u0442 \u2014 \u043E\u0442 \u043F\u0435\u0440\u0432\u043E\u0433\u043E \u0431\u0440\u0430\u043A\u0430; \u0441\u044B\u043D \u0428\u0430\u043F\u0438 \u2014 \u043E\u0442 \u0431\u0440\u0430\u043A\u0430 \u0441 \u0416\u0430\u0432\u0430\u0442." }
+    note: { en: "Married twice (confirmed by Grisha, 27 Dec 2026). First marriage: daughter Muminat. Second marriage, to Zhavadat (Dzhavadad) Kaziyeva: son Shapi.", ru: "\u0411\u044B\u043B \u0436\u0435\u043D\u0430\u0442 \u0434\u0432\u0430\u0436\u0434\u044B (\u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u043E \u0413\u0440\u0438\u0448\u0435\u0439, 27.12.2026). \u041F\u0435\u0440\u0432\u044B\u0439 \u0431\u0440\u0430\u043A: \u0434\u043E\u0447\u044C \u041C\u0443\u043C\u0438\u043D\u0430\u0442. \u0412\u0442\u043E\u0440\u043E\u0439 \u0431\u0440\u0430\u043A, \u0441 \u0416\u0430\u0432\u0430\u0434\u0430\u0442 (\u0414\u0436\u0430\u0432\u0430\u0434\u0430\u0434) \u041A\u0430\u0437\u0438\u0435\u0432\u043E\u0439: \u0441\u044B\u043D \u0428\u0430\u043F\u0438." }
   },
   {
     id: "TAKH-MURSALI",
@@ -2168,19 +2176,20 @@ const REL_PEOPLE = [
     place: { en: "Orekhovo-Zuyevo \u2192 Moscow", ru: "\u041E\u0440\u0435\u0445\u043E\u0432\u043E-\u0417\u0443\u0435\u0432\u043E \u2192 \u041C\u043E\u0441\u043A\u0432\u0430" },
     relation: { en: "Paternal grandmother", ru: "\u0411\u0430\u0431\u0443\u0448\u043A\u0430 \u043F\u043E \u043E\u0442\u0446\u0443" },
     source: { en: "Ancestry tree", ru: "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry" },
-    note: { en: "No siblings of Vera are recorded in the Ancestry GEDCOM.", ru: "\u0412 GEDCOM Ancestry \u0431\u0440\u0430\u0442\u044C\u044F \u0438 \u0441\u0451\u0441\u0442\u0440\u044B \u0412\u0435\u0440\u044B \u043D\u0435 \u0443\u043A\u0430\u0437\u0430\u043D\u044B." }
+    note: { en: "Bore the surname Fedulova. Her father, Grigoriy Yegorovich, was born Kapralov and later changed his own surname to Fedulov (Grisha, 27 Dec 2026). The 1907 Orekhovo birth record names a brother, Georgiy Grigoryevich (TsGAMO f. 18I op. 1 d. 25, scan 559).", ru: "\u041D\u043E\u0441\u0438\u043B\u0430 \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u0430. \u0415\u0451 \u043E\u0442\u0435\u0446 \u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u0440\u043E\u0434\u0438\u043B\u0441\u044F \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u044B\u043C \u0438 \u043F\u043E\u0437\u0436\u0435 \u0441\u0430\u043C \u0441\u043C\u0435\u043D\u0438\u043B \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u043D\u0430 \u0424\u0435\u0434\u0443\u043B\u043E\u0432 (\u0413\u0440\u0438\u0448\u0430, 27.12.2026). \u0412 \u0437\u0430\u043F\u0438\u0441\u0438 \u0441. \u041E\u0440\u0435\u0445\u043E\u0432\u043E 1907 \u0433. \u043D\u0430\u0437\u0432\u0430\u043D \u0431\u0440\u0430\u0442 \u0413\u0435\u043E\u0440\u0433\u0438\u0439 \u0413\u0440\u0438\u0433\u043E\u0440\u044C\u0435\u0432\u0438\u0447 (\u0426\u0413\u0410\u041C\u041E \u0444. 18\u0418 \u043E\u043F. 1 \u0434. 25, \u0441\u043A\u0430\u043D 559)." }
   },
   {
     id: "I102634642037",
     sex: "m",
     branches: ["zykovfed"],
     status: "tree",
-    name: { en: "Grigoriy Yegorovich Kapralov", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432" },
-    short: { en: "Grigoriy Kapralov", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432" },
+    name: { en: "Grigoriy Yegorovich Kapralov (later Fedulov)", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0415\u0433\u043E\u0440\u043E\u0432\u0438\u0447 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (\u0437\u0430\u0442\u0435\u043C \u0424\u0435\u0434\u0443\u043B\u043E\u0432)" },
+    short: { en: "Grigoriy Kapralov (Fedulov)", ru: "\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (\u0424\u0435\u0434\u0443\u043B\u043E\u0432)" },
     dates: { en: "1888 \u2013 Aug 1971", ru: "1888 \u2013 \u0430\u0432\u0433. 1971" },
-    place: { en: "Kuchki, Vladimir Oblast", ru: "\u041A\u0443\u0447\u043A\u0438, \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u0430\u044F \u043E\u0431\u043B." },
+    place: { en: "Kuchki, Yuryev-Polsky district, Vladimir Oblast", ru: "\u0441. \u041A\u0443\u0447\u043A\u0438, \u042E\u0440\u044C\u0435\u0432-\u041F\u043E\u043B\u044C\u0441\u043A\u0438\u0439 \u0440-\u043D, \u0412\u043B\u0430\u0434\u0438\u043C\u0438\u0440\u0441\u043A\u0430\u044F \u043E\u0431\u043B." },
     relation: { en: "Father of Vera Fedulova", ru: "\u041E\u0442\u0435\u0446 \u0412\u0435\u0440\u044B \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u043E\u0439" },
-    source: { en: "Ancestry tree", ru: "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry" }
+    source: { en: "Ancestry tree; Grisha (27 Dec 2026); Orekhovo metric books 1907\u20131917 (Yandex Archive)", ru: "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry; \u0413\u0440\u0438\u0448\u0430 (27.12.2026); \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u043A\u043D\u0438\u0433\u0438 \u0441. \u041E\u0440\u0435\u0445\u043E\u0432\u043E 1907\u20131917 (\u042F\u043D\u0434\u0435\u043A\u0441 \u0410\u0440\u0445\u0438\u0432)" },
+    note: { en: "Born Kapralov; at some point he changed his own surname to Fedulov (Grisha, 27 Dec 2026). The Orekhovo metric books of 1907\u20131917 record him as \xAB\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0413\u0435\u043E\u0440\u0433\u0438\u0435\u0432/\u0415\u0433\u043E\u0440\u043E\u0432 \u0424\u0435\u0434\u0443\u043B\u043E\u0432\xBB of s. Kuchki, Yuryevsky uyezd, with his wife Irina Ioannovna; a son Georgiy was born in 1907 (TsGAMO f. 18I op. 1 d. 25, scan 559). Parish: St. Michael the Archangel church, s. Kuchki, Yuryevsky uyezd. The GAVO metric-book index lists no Kuchki book for 1864\u20131894, so the 1888 birth entry is not yet located; nearest listed books are 1863 (f. 556 op. 6 d. 102) and 1895 (f. 590 op. 14 d. 3). 1858 revision list: f. 301 op. 5 d. 869.", ru: "\u0420\u043E\u0434\u0438\u043B\u0441\u044F \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u044B\u043C; \u0432 \u043A\u0430\u043A\u043E\u0439-\u0442\u043E \u043C\u043E\u043C\u0435\u043D\u0442 \u0441\u0430\u043C \u0441\u043C\u0435\u043D\u0438\u043B \u0444\u0430\u043C\u0438\u043B\u0438\u044E \u043D\u0430 \u0424\u0435\u0434\u0443\u043B\u043E\u0432 (\u0413\u0440\u0438\u0448\u0430, 27.12.2026). \u0412 \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0445 \u043A\u043D\u0438\u0433\u0430\u0445 \u0441. \u041E\u0440\u0435\u0445\u043E\u0432\u043E 1907\u20131917 \u0433\u0433. \u043E\u043D \u0437\u0430\u043F\u0438\u0441\u0430\u043D \u043A\u0430\u043A \xAB\u0413\u0440\u0438\u0433\u043E\u0440\u0438\u0439 \u0413\u0435\u043E\u0440\u0433\u0438\u0435\u0432/\u0415\u0433\u043E\u0440\u043E\u0432 \u0424\u0435\u0434\u0443\u043B\u043E\u0432\xBB \u0438\u0437 \u0441. \u041A\u0443\u0447\u043A\u0438 \u042E\u0440\u044C\u0435\u0432\u0441\u043A\u043E\u0433\u043E \u0443\u0435\u0437\u0434\u0430, \u0441 \u0436\u0435\u043D\u043E\u0439 \u0418\u0440\u0438\u043D\u043E\u0439 \u0418\u043E\u0430\u043D\u043D\u043E\u0432\u043D\u043E\u0439; \u0432 1907 \u0433. \u0440\u043E\u0434\u0438\u043B\u0441\u044F \u0441\u044B\u043D \u0413\u0435\u043E\u0440\u0433\u0438\u0439 (\u0426\u0413\u0410\u041C\u041E \u0444. 18\u0418 \u043E\u043F. 1 \u0434. 25, \u0441\u043A\u0430\u043D 559). \u041F\u0440\u0438\u0445\u043E\u0434: \u041C\u0438\u0445\u0430\u0438\u043B\u043E-\u0410\u0440\u0445\u0430\u043D\u0433\u0435\u043B\u044C\u0441\u043A\u0430\u044F \u0446\u0435\u0440\u043A\u043E\u0432\u044C \u0441. \u041A\u0443\u0447\u043A\u0438 \u042E\u0440\u044C\u0435\u0432\u0441\u043A\u043E\u0433\u043E \u0443\u0435\u0437\u0434\u0430. \u0412 \u0443\u043A\u0430\u0437\u0430\u0442\u0435\u043B\u0435 \u043C\u0435\u0442\u0440\u0438\u0447\u0435\u0441\u043A\u0438\u0445 \u043A\u043D\u0438\u0433 \u0413\u0410\u0412\u041E \u043D\u0435\u0442 \u043A\u043D\u0438\u0433 \u0441. \u041A\u0443\u0447\u043A\u0438 \u0437\u0430 1864\u20131894 \u0433\u0433., \u043F\u043E\u044D\u0442\u043E\u043C\u0443 \u0437\u0430\u043F\u0438\u0441\u044C \u043E \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u0438 1888 \u0433. \u043F\u043E\u043A\u0430 \u043D\u0435 \u043D\u0430\u0439\u0434\u0435\u043D\u0430; \u0431\u043B\u0438\u0436\u0430\u0439\u0448\u0438\u0435 \u0443\u043A\u0430\u0437\u0430\u043D\u043D\u044B\u0435 \u043A\u043D\u0438\u0433\u0438 \u2014 1863 \u0433. (\u0444. 556 \u043E\u043F. 6 \u0434. 102) \u0438 1895 \u0433. (\u0444. 590 \u043E\u043F. 14 \u0434. 3). \u0420\u0435\u0432\u0438\u0437\u0441\u043A\u0430\u044F \u0441\u043A\u0430\u0437\u043A\u0430 1858 \u0433.: \u0444. 301 \u043E\u043F. 5 \u0434. 869." }
   },
   {
     id: "I102634642133",
@@ -2755,7 +2764,7 @@ const REL_UNITS = [
     parents: ["I102634642328", "I102634642296"],
     marriage: "solid",
     branches: ["shapiyev", "kaziev"],
-    group: { en: "Ismail Shapiyev \xB7 marriage to Zhavad", ru: "\u0418\u0441\u043C\u0430\u0438\u043B \u0428\u0430\u043F\u0438\u0435\u0432 \xB7 \u0431\u0440\u0430\u043A \u0441 \u0416\u0430\u0432\u0430\u0442" },
+    group: { en: "Ismail Shapiyev \xB7 second marriage, to Zhavadat (Dzhavadad) Kaziyeva", ru: "\u0418\u0441\u043C\u0430\u0438\u043B \u0428\u0430\u043F\u0438\u0435\u0432 \xB7 \u0432\u0442\u043E\u0440\u043E\u0439 \u0431\u0440\u0430\u043A, \u0441 \u0416\u0430\u0432\u0430\u0434\u0430\u0442 (\u0414\u0436\u0430\u0432\u0430\u0434\u0430\u0434) \u041A\u0430\u0437\u0438\u0435\u0432\u043E\u0439" },
     children: [
       { id: "I102623795689", link: "solid" },
       { id: "FAM-KHADIZHAT-SH", link: "dashed" }
@@ -2970,7 +2979,7 @@ const FAN_SHORT = {
   I102623795394: { en: "Maria Zyk.", ru: "\u041C\u0430\u0440\u0438\u044F \u0417\u044B\u043A." },
   I102634642328: { en: "Ismail Sh.", ru: "\u0418\u0441\u043C\u0430\u0438\u043B \u0428." },
   I102634642296: { en: "Zhavad", ru: "\u0416\u0430\u0432\u0430\u0442" },
-  I102634642037: { en: "G. Kapralov", ru: "\u0413. \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432" },
+  I102634642037: { en: "G. Kapralov (Fedulov)", ru: "\u0413. \u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432 (\u0424\u0435\u0434\u0443\u043B\u043E\u0432)" },
   I102634642133: { en: "I. Fedulova", ru: "\u0418. \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u0430" },
   "YA-ANDREYAN-NIKESHOV": { en: "Andreyan*", ru: "\u0410\u043D\u0434\u0440\u0435\u044F\u043D*" },
   "YA-EVDOKIA-NIKESHOVA": { en: "Evdokia*", ru: "\u0415\u0432\u0434\u043E\u043A\u0438\u044F*" },
@@ -3040,38 +3049,38 @@ function FanChart({
     /* @__PURE__ */ jsxDEV("g", { onClick: () => setSel("I102617009405"), style: { cursor: "pointer" }, role: "button", children: [
       /* @__PURE__ */ jsxDEV("circle", { cx, cy, r: radii[1], fill: sel === "I102617009405" ? theme.fill.secondary : theme.bg.elevated, stroke: theme.border.focus, strokeWidth: 2 }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2725,
+        lineNumber: 2734,
         columnNumber: 7
       }, this),
       /* @__PURE__ */ jsxDEV("text", { x: cx, y: cy - 4, fontSize: 12, fontWeight: 700, textAnchor: "middle", fill: theme.text.primary, children: L("Grisha", "\u0413\u0440\u0438\u0448\u0430") }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2726,
+        lineNumber: 2735,
         columnNumber: 7
       }, this),
       /* @__PURE__ */ jsxDEV("text", { x: cx, y: cy + 10, fontSize: 10, textAnchor: "middle", fill: theme.text.secondary, children: L("Shapiyev", "\u0428\u0430\u043F\u0438\u0435\u0432") }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2729,
+        lineNumber: 2738,
         columnNumber: 7
       }, this),
       /* @__PURE__ */ jsxDEV("g", { children: [
         /* @__PURE__ */ jsxDEV("rect", { x: cx + radii[1] - 24, y: cy - radii[1] - 2, width: 26, height: 15, rx: 7, fill: theme.fill.primary }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2733,
+          lineNumber: 2742,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV("text", { x: cx + radii[1] - 11, y: cy - radii[1] + 9, fontSize: 9.5, fontWeight: 700, textAnchor: "middle", fill: theme.text.onPrimary, children: "+1" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2734,
+          lineNumber: 2743,
           columnNumber: 9
         }, this)
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2732,
+        lineNumber: 2741,
         columnNumber: 7
       }, this)
     ] }, "hub", true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 2724,
+      lineNumber: 2733,
       columnNumber: 5
     }, this)
   );
@@ -3109,7 +3118,7 @@ function FanChart({
           false,
           {
             fileName: "source.canvas.tsx",
-            lineNumber: 2767,
+            lineNumber: 2776,
             columnNumber: 9
           },
           this
@@ -3122,7 +3131,7 @@ function FanChart({
         els.push(
           /* @__PURE__ */ jsxDEV("text", { x: tx, y: ty + 4, fontSize: 12, fontWeight: 600, textAnchor: "middle", fill: ink, style: { pointerEvents: "none" }, children: label }, "t" + ring + "-" + i, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 2786,
+            lineNumber: 2795,
             columnNumber: 11
           }, this)
         );
@@ -3152,7 +3161,7 @@ function FanChart({
             false,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 2799,
+              lineNumber: 2808,
               columnNumber: 11
             },
             this
@@ -3168,17 +3177,17 @@ function FanChart({
           /* @__PURE__ */ jsxDEV("g", { onClick: () => setSel(slot.id), style: { cursor: "pointer" }, children: [
             /* @__PURE__ */ jsxDEV("rect", { x: bx - 11, y: byy - 7.5, width: 22, height: 15, rx: 7, fill: theme.fill.primary }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 2823,
+              lineNumber: 2832,
               columnNumber: 13
             }, this),
             /* @__PURE__ */ jsxDEV("text", { x: bx, y: byy + 3.5, fontSize: 9.5, fontWeight: 700, textAnchor: "middle", fill: theme.text.onPrimary, children: "+" + sibs }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 2824,
+              lineNumber: 2833,
               columnNumber: 13
             }, this)
           ] }, "b" + ring + "-" + i, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 2822,
+            lineNumber: 2831,
             columnNumber: 11
           }, this)
         );
@@ -3189,17 +3198,17 @@ function FanChart({
     /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }, children: [
       /* @__PURE__ */ jsxDEV(Button, { label: "\u2212", onClick: () => setZoom((z) => Math.max(0.6, Math.round((z - 0.2) * 10) / 10)) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2836,
+        lineNumber: 2845,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV(Button, { label: "+", onClick: () => setZoom((z) => Math.min(2.4, Math.round((z + 0.2) * 10) / 10)) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2837,
+        lineNumber: 2846,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV(Button, { label: L("Fit", "\u041F\u043E \u0448\u0438\u0440\u0438\u043D\u0435"), onClick: () => setZoom(1) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2838,
+        lineNumber: 2847,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV("span", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: [
@@ -3208,12 +3217,12 @@ function FanChart({
         L("Tap a wedge for details and siblings", "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u0441\u0435\u043A\u0442\u043E\u0440, \u0447\u0442\u043E\u0431\u044B \u0443\u0432\u0438\u0434\u0435\u0442\u044C \u043F\u043E\u0434\u0440\u043E\u0431\u043D\u043E\u0441\u0442\u0438 \u0438 \u0431\u0440\u0430\u0442\u044C\u0435\u0432/\u0441\u0435\u0441\u0442\u0451\u0440")
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2839,
+        lineNumber: 2848,
         columnNumber: 9
       }, this)
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 2835,
+      lineNumber: 2844,
       columnNumber: 7
     }, this),
     /* @__PURE__ */ jsxDEV("div", { style: { overflow: "auto", border: "1px solid " + theme.border.default, borderRadius: theme.radius.lg, background: theme.bg.subtle, padding: 4, WebkitOverflowScrolling: "touch" }, children: /* @__PURE__ */ jsxDEV(
@@ -3230,79 +3239,79 @@ function FanChart({
       false,
       {
         fileName: "source.canvas.tsx",
-        lineNumber: 2844,
+        lineNumber: 2853,
         columnNumber: 9
       },
       this
     ) }, void 0, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 2843,
+      lineNumber: 2852,
       columnNumber: 7
     }, this),
     /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 12, fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: [
       branchNames.map((bn, k) => /* @__PURE__ */ jsxDEV("span", { style: { display: "inline-flex", alignItems: "center", gap: 6 }, children: [
         /* @__PURE__ */ jsxDEV("svg", { width: "14", height: "14", children: /* @__PURE__ */ jsxDEV("rect", { x: "1", y: "1", width: "12", height: "12", rx: "3", fill: branchColors[k] + "66", stroke: branchColors[k] }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2857,
+          lineNumber: 2866,
           columnNumber: 41
         }, this) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2857,
+          lineNumber: 2866,
           columnNumber: 13
         }, this),
         bn[lang]
       ] }, k, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2856,
+        lineNumber: 2865,
         columnNumber: 11
       }, this)),
       /* @__PURE__ */ jsxDEV("span", { style: { display: "inline-flex", alignItems: "center", gap: 6 }, children: [
         /* @__PURE__ */ jsxDEV("svg", { width: "14", height: "14", children: /* @__PURE__ */ jsxDEV("rect", { x: "1", y: "1", width: "12", height: "12", rx: "3", fill: "none", stroke: theme.text.secondary, strokeDasharray: "3 2" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2862,
+          lineNumber: 2871,
           columnNumber: 39
         }, this) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2862,
+          lineNumber: 2871,
           columnNumber: 11
         }, this),
         L("Dashed border = pending / hypothesis link (*)", "\u041F\u0443\u043D\u043A\u0442\u0438\u0440\u043D\u0430\u044F \u0440\u0430\u043C\u043A\u0430 = \u0441\u0432\u044F\u0437\u044C \u043E\u0436\u0438\u0434\u0430\u0435\u0442 \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u044F / \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 (*)")
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2861,
+        lineNumber: 2870,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV("span", { style: { display: "inline-flex", alignItems: "center", gap: 6 }, children: [
         /* @__PURE__ */ jsxDEV("svg", { width: "22", height: "15", children: [
           /* @__PURE__ */ jsxDEV("rect", { x: "0", y: "0", width: "22", height: "15", rx: "7", fill: theme.fill.primary }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 2866,
+            lineNumber: 2875,
             columnNumber: 39
           }, this),
           /* @__PURE__ */ jsxDEV("text", { x: "11", y: "11", fontSize: "9.5", fontWeight: "700", textAnchor: "middle", fill: theme.text.onPrimary, children: "+N" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 2866,
+            lineNumber: 2875,
             columnNumber: 115
           }, this)
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 2866,
+          lineNumber: 2875,
           columnNumber: 11
         }, this),
         L("Known brothers & sisters (tap to list)", "\u0418\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0435 \u0431\u0440\u0430\u0442\u044C\u044F \u0438 \u0441\u0451\u0441\u0442\u0440\u044B (\u043D\u0430\u0436\u043C\u0438\u0442\u0435, \u0447\u0442\u043E\u0431\u044B \u0443\u0432\u0438\u0434\u0435\u0442\u044C)")
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2865,
+        lineNumber: 2874,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV("span", { children: L("Faded dashed slot marked \u201CUnknown\u201D = unknown ancestor", "\u0411\u043B\u0435\u0434\u043D\u044B\u0439 \u043F\u0443\u043D\u043A\u0442\u0438\u0440\u043D\u044B\u0439 \u0441\u0435\u043A\u0442\u043E\u0440 \u0441 \u043F\u043E\u043C\u0435\u0442\u043A\u043E\u0439 \xAB\u041D\u0435\u0438\u0437\u0432.\xBB = \u043D\u0435\u0438\u0437\u0432\u0435\u0441\u0442\u043D\u044B\u0439 \u043F\u0440\u0435\u0434\u043E\u043A") }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2869,
+        lineNumber: 2878,
         columnNumber: 9
       }, this)
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 2854,
+      lineNumber: 2863,
       columnNumber: 7
     }, this),
     hub && sel === "I102617009405" && /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: L(
@@ -3310,12 +3319,12 @@ function FanChart({
       "\u0426\u0435\u043D\u0442\u0440: \u0413\u0440\u0438\u0448\u0430. +1 = \u0435\u0433\u043E \u0431\u0440\u0430\u0442 \u0410\u043B\u0435\u043A\u0441\u0435\u0439 (\u0440\u043E\u0434. 1975). \u0421\u0443\u043F\u0440\u0443\u0433\u0430: \u041C\u0430\u0440\u0442\u0430 \u0420\u0435\u0443\u0441 (\u0431\u0440\u0430\u043A 2010). \u0414\u0435\u0442\u0438 \u0432 \u0434\u0435\u0440\u0435\u0432\u0435 Ancestry \u043D\u0435 \u0443\u043A\u0430\u0437\u0430\u043D\u044B."
     ) }, void 0, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 2872,
+      lineNumber: 2881,
       columnNumber: 9
     }, this)
   ] }, void 0, true, {
     fileName: "source.canvas.tsx",
-    lineNumber: 2834,
+    lineNumber: 2843,
     columnNumber: 5
   }, this);
 }
@@ -3417,29 +3426,29 @@ function RelationshipDiagram({ lang }) {
         false,
         {
           fileName: "source.canvas.tsx",
-          lineNumber: 2969,
+          lineNumber: 2978,
           columnNumber: 9
         },
         this
       ),
       /* @__PURE__ */ jsxDEV("text", { x: x + 10, y: y + 20, fontSize: 14, fontWeight: 600, fill: theme.text.primary, children: (p.sex === "f" ? "\u2640 " : p.sex === "m" ? "\u2642 " : "") + fit(p.short[lang], w) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2980,
+        lineNumber: 2989,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV("text", { x: x + 10, y: y + 37, fontSize: 12, fill: theme.text.secondary, children: fit(p.dates[lang], w, 12) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2983,
+        lineNumber: 2992,
         columnNumber: 9
       }, this),
       /* @__PURE__ */ jsxDEV("text", { x: x + 10, y: y + 52, fontSize: 11, fill: theme.text.tertiary, children: fit(statusLabel(p.status), w, 11) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 2986,
+        lineNumber: 2995,
         columnNumber: 9
       }, this)
     ] }, key, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 2968,
+      lineNumber: 2977,
       columnNumber: 7
     }, this);
   };
@@ -3464,7 +3473,7 @@ function RelationshipDiagram({ lang }) {
     if (!p) return null;
     return /* @__PURE__ */ jsxDEV(Button, { variant: "quiet", label: (prefix ?? "") + p.short[lang], onClick: () => setSel(id) }, (prefix ?? "") + id, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 3016,
+      lineNumber: 3025,
       columnNumber: 7
     }, this);
   };
@@ -3501,18 +3510,18 @@ function RelationshipDiagram({ lang }) {
       false,
       {
         fileName: "source.canvas.tsx",
-        lineNumber: 3036,
+        lineNumber: 3045,
         columnNumber: 11
       },
       this
     )) }, void 0, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 3030,
+      lineNumber: 3039,
       columnNumber: 7
     }, this),
     mode !== "tree" && /* @__PURE__ */ jsxDEV(FanChart, { lang, mode, sel, setSel, siblingsOf, byId }, void 0, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 3057,
+      lineNumber: 3066,
       columnNumber: 9
     }, this),
     mode === "tree" && /* @__PURE__ */ jsxDEV(Fragment, { children: [
@@ -3537,29 +3546,29 @@ function RelationshipDiagram({ lang }) {
         false,
         {
           fileName: "source.canvas.tsx",
-          lineNumber: 3064,
+          lineNumber: 3073,
           columnNumber: 11
         },
         this
       )) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3062,
+        lineNumber: 3071,
         columnNumber: 7
       }, this),
       /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }, children: [
         /* @__PURE__ */ jsxDEV(Button, { label: "\u2212", onClick: () => setZoom((z) => Math.max(0.6, Math.round((z - 0.2) * 10) / 10)) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3085,
+          lineNumber: 3094,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV(Button, { label: "+", onClick: () => setZoom((z) => Math.min(2.2, Math.round((z + 0.2) * 10) / 10)) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3086,
+          lineNumber: 3095,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV(Button, { label: L("Fit", "\u041F\u043E \u0448\u0438\u0440\u0438\u043D\u0435"), onClick: () => setZoom(1) }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3087,
+          lineNumber: 3096,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV("span", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: [
@@ -3568,55 +3577,55 @@ function RelationshipDiagram({ lang }) {
           L("Tap a person for details", "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u0447\u0435\u043B\u043E\u0432\u0435\u043A\u0430, \u0447\u0442\u043E\u0431\u044B \u0443\u0432\u0438\u0434\u0435\u0442\u044C \u043F\u043E\u0434\u0440\u043E\u0431\u043D\u043E\u0441\u0442\u0438")
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3088,
+          lineNumber: 3097,
           columnNumber: 9
         }, this)
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3084,
+        lineNumber: 3093,
         columnNumber: 7
       }, this),
       /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 14, fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: [
         /* @__PURE__ */ jsxDEV("span", { style: { display: "inline-flex", alignItems: "center", gap: 6 }, children: [
           /* @__PURE__ */ jsxDEV("svg", { width: "34", height: "8", children: /* @__PURE__ */ jsxDEV("line", { x1: "0", y1: "4", x2: "34", y2: "4", stroke: solid, strokeWidth: "2.2" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3096,
+            lineNumber: 3105,
             columnNumber: 38
           }, this) }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3096,
+            lineNumber: 3105,
             columnNumber: 11
           }, this),
           L("Solid = verified (Ancestry / TsAMO / Yandex Archive / Takhnaeva)", "\u0421\u043F\u043B\u043E\u0448\u043D\u0430\u044F = \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u043E (Ancestry / \u0426\u0410\u041C\u041E / \u042F\u043D\u0434\u0435\u043A\u0441 \u0410\u0440\u0445\u0438\u0432 / \u0422\u0430\u0445\u043D\u0430\u0435\u0432\u0430)")
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3095,
+          lineNumber: 3104,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV("span", { style: { display: "inline-flex", alignItems: "center", gap: 6 }, children: [
           /* @__PURE__ */ jsxDEV("svg", { width: "34", height: "8", children: /* @__PURE__ */ jsxDEV("line", { x1: "0", y1: "4", x2: "34", y2: "4", stroke: dash, strokeWidth: "2.2", strokeDasharray: "5 3" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3100,
+            lineNumber: 3109,
             columnNumber: 38
           }, this) }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3100,
+            lineNumber: 3109,
             columnNumber: 11
           }, this),
           L("Dashed = hypothesis / DNA or Familio lead (archive confirmation pending)", "\u041F\u0443\u043D\u043A\u0442\u0438\u0440 = \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 / \u0432\u0435\u0440\u0441\u0438\u044F \u043F\u043E \u0414\u041D\u041A \u0438\u043B\u0438 Familio (\u0436\u0434\u0451\u0442 \u0430\u0440\u0445\u0438\u0432\u043D\u043E\u0433\u043E \u043F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u0438\u044F)")
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3099,
+          lineNumber: 3108,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV("span", { children: L("\u2640 woman \xB7 \u2642 man \xB7 boxes in a bracket row are brothers & sisters", "\u2640 \u0436\u0435\u043D\u0449\u0438\u043D\u0430 \xB7 \u2642 \u043C\u0443\u0436\u0447\u0438\u043D\u0430 \xB7 \u0432 \u043E\u0434\u043D\u043E\u0439 \u0441\u043A\u043E\u0431\u043A\u0435 \u2014 \u0431\u0440\u0430\u0442\u044C\u044F \u0438 \u0441\u0451\u0441\u0442\u0440\u044B") }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3103,
+          lineNumber: 3112,
           columnNumber: 9
         }, this)
       ] }, void 0, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3094,
+        lineNumber: 3103,
         columnNumber: 7
       }, this),
       /* @__PURE__ */ jsxDEV(
@@ -3645,7 +3654,7 @@ function RelationshipDiagram({ lang }) {
                 els.push(
                   /* @__PURE__ */ jsxDEV("text", { x: PX, y: 15, fontSize: 12, fontWeight: 600, fill: theme.text.secondary, children: fit(u.group[lang], W - PX, 12) }, "g", false, {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3128,
+                    lineNumber: 3137,
                     columnNumber: 15
                   }, this)
                 );
@@ -3655,14 +3664,14 @@ function RelationshipDiagram({ lang }) {
                   els.push(
                     /* @__PURE__ */ jsxDEV("line", { x1: PX + PW, y1: py + PH / 2, x2: PX + PW + 28, y2: py + PH / 2, stroke: solid, strokeWidth: 2 }, "m", false, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3136,
+                      lineNumber: 3145,
                       columnNumber: 17
                     }, this)
                   );
                   els.push(
                     /* @__PURE__ */ jsxDEV("text", { x: PX + PW + 14, y: py + PH / 2 - 4, fontSize: 11, textAnchor: "middle", fill: theme.text.tertiary, children: "=" }, "eq", false, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3139,
+                      lineNumber: 3148,
                       columnNumber: 17
                     }, this)
                   );
@@ -3677,24 +3686,24 @@ function RelationshipDiagram({ lang }) {
                   const lastMid = firstMid + (u.children.length - 1) * (CH + GAP);
                   els.push(/* @__PURE__ */ jsxDEV("line", { x1: stemX, y1: startY, x2: stemX, y2: startY + 8, stroke: solid, strokeWidth: 2 }, "s", false, {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3152,
+                    lineNumber: 3161,
                     columnNumber: 24
                   }, this));
                   els.push(/* @__PURE__ */ jsxDEV("line", { x1: stemX, y1: startY + 8, x2: TRUNK, y2: startY + 8, stroke: solid, strokeWidth: 2 }, "s2", false, {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3153,
+                    lineNumber: 3162,
                     columnNumber: 24
                   }, this));
                   els.push(
                     /* @__PURE__ */ jsxDEV("text", { x: TRUNK, y: labelY, fontSize: 11, fill: theme.text.tertiary, children: u.children.length > 1 ? L("Children \u2014 brothers & sisters:", "\u0414\u0435\u0442\u0438 \u2014 \u0431\u0440\u0430\u0442\u044C\u044F \u0438 \u0441\u0451\u0441\u0442\u0440\u044B:") : L("Child:", "\u0420\u0435\u0431\u0451\u043D\u043E\u043A:") }, "sl", false, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3155,
+                      lineNumber: 3164,
                       columnNumber: 17
                     }, this)
                   );
                   els.push(/* @__PURE__ */ jsxDEV("line", { x1: TRUNK, y1: startY + 8, x2: TRUNK, y2: lastMid, stroke: solid, strokeWidth: 2 }, "tr", false, {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3161,
+                    lineNumber: 3170,
                     columnNumber: 24
                   }, this));
                   u.children.forEach((c, i) => {
@@ -3717,7 +3726,7 @@ function RelationshipDiagram({ lang }) {
                         false,
                         {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 3167,
+                          lineNumber: 3176,
                           columnNumber: 19
                         },
                         this
@@ -3729,13 +3738,13 @@ function RelationshipDiagram({ lang }) {
                 els.push(
                   /* @__PURE__ */ jsxDEV("line", { x1: PX, y1: unitHeight(u) + 4, x2: W - PX, y2: unitHeight(u) + 4, stroke: theme.border.subtle, strokeWidth: 1 }, "sep", false, {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3182,
+                    lineNumber: 3191,
                     columnNumber: 15
                   }, this)
                 );
                 return /* @__PURE__ */ jsxDEV("g", { transform: "translate(0 " + top + ")", children: els }, u.id, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 3185,
+                  lineNumber: 3194,
                   columnNumber: 15
                 }, this);
               })
@@ -3744,7 +3753,7 @@ function RelationshipDiagram({ lang }) {
             false,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 3117,
+              lineNumber: 3126,
               columnNumber: 9
             },
             this
@@ -3754,7 +3763,7 @@ function RelationshipDiagram({ lang }) {
         false,
         {
           fileName: "source.canvas.tsx",
-          lineNumber: 3106,
+          lineNumber: 3115,
           columnNumber: 7
         },
         this
@@ -3765,23 +3774,23 @@ function RelationshipDiagram({ lang }) {
           ":"
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3198,
+          lineNumber: 3207,
           columnNumber: 15
         }, this),
         " ",
         u.note ? u.note[lang] : ""
       ] }, u.id, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3197,
+        lineNumber: 3206,
         columnNumber: 13
       }, this)) }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3195,
+        lineNumber: 3204,
         columnNumber: 9
       }, this)
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 3061,
+      lineNumber: 3070,
       columnNumber: 7
     }, this),
     /* @__PURE__ */ jsxDEV(
@@ -3799,7 +3808,7 @@ function RelationshipDiagram({ lang }) {
         children: [
           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.heading3.fontSize, fontWeight: theme.weight.semibold, color: theme.text.primary }, children: L("Cousins", "\u0414\u0432\u043E\u044E\u0440\u043E\u0434\u043D\u044B\u0435 \u0431\u0440\u0430\u0442\u044C\u044F \u0438 \u0441\u0451\u0441\u0442\u0440\u044B") }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3219,
+            lineNumber: 3228,
             columnNumber: 9
           }, this),
           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.subtext.fontSize, color: theme.text.secondary }, children: L(
@@ -3807,12 +3816,12 @@ function RelationshipDiagram({ lang }) {
             "11 \u0434\u0432\u043E\u044E\u0440\u043E\u0434\u043D\u044B\u0445 \u0431\u0440\u0430\u0442\u044C\u0435\u0432 \u0438 \u0441\u0435\u0441\u0442\u0451\u0440 \u0441\u043E \u0441\u043B\u043E\u0432 \u0413\u0440\u0438\u0448\u0438 (27 \u0434\u0435\u043A. 2026): 9 \u043F\u043E \u043E\u0442\u0446\u0443, 2 \u043F\u043E \u043C\u0430\u0442\u0435\u0440\u0438. \u0411\u043E\u043B\u0435\u0435 \u0434\u0430\u043B\u044C\u043D\u0438\u0435 \u0447\u043E\u0445\u0441\u043A\u0438\u0435 \u043B\u0438\u043D\u0438\u0438 \u043D\u0438\u0436\u0435 \u0432\u0437\u044F\u0442\u044B \u0438\u0437 \u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\u0441\u043A\u043E\u0433\u043E \u0434\u0440\u0435\u0432\u0430 Familio \u2014 \u044D\u0442\u043E \u0432\u0435\u0440\u0441\u0438\u0438, \u0430 \u043D\u0435 \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B. \u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u0438\u043C\u044F, \u0447\u0442\u043E\u0431\u044B \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0435\u0433\u043E \u0432 \u0441\u0445\u0435\u043C\u0435."
           ) }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3222,
+            lineNumber: 3231,
             columnNumber: 9
           }, this),
           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.label.fontSize, fontWeight: theme.weight.semibold, color: theme.text.primary }, children: L("1st cousins \xB7 confirmed by family (11)", "\u0414\u0432\u043E\u044E\u0440\u043E\u0434\u043D\u044B\u0435 \xB7 \u0441\u043E \u0441\u043B\u043E\u0432 \u0441\u0435\u043C\u044C\u0438 (11)") }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3228,
+            lineNumber: 3237,
             columnNumber: 9
           }, this),
           [
@@ -3823,22 +3832,22 @@ function RelationshipDiagram({ lang }) {
           ].map((g) => /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 6 }, children: [
             /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: g.label[lang] + " \xB7 " + g.kids.length }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3238,
+              lineNumber: 3247,
               columnNumber: 13
             }, this),
             /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 }, children: g.kids.map((id) => chip(id)) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3241,
+              lineNumber: 3250,
               columnNumber: 13
             }, this)
           ] }, g.parent, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3237,
+            lineNumber: 3246,
             columnNumber: 11
           }, this)),
           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.label.fontSize, fontWeight: theme.weight.semibold, color: theme.text.primary }, children: L("2nd & 3rd cousin lines \xB7 Familio leads", "\u041B\u0438\u043D\u0438\u0438 \u0442\u0440\u043E\u044E\u0440\u043E\u0434\u043D\u044B\u0445 \u0438 \u0431\u043E\u043B\u0435\u0435 \u0434\u0430\u043B\u044C\u043D\u0438\u0445 \xB7 \u0432\u0435\u0440\u0441\u0438\u0438 Familio") }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3246,
+            lineNumber: 3255,
             columnNumber: 9
           }, this),
           [
@@ -3851,17 +3860,17 @@ function RelationshipDiagram({ lang }) {
           ].map((g, k) => /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 6 }, children: [
             /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: g.label[lang] }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3258,
+              lineNumber: 3267,
               columnNumber: 13
             }, this),
             /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 }, children: g.ids.map((id) => chip(id)) }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3261,
+              lineNumber: 3270,
               columnNumber: 13
             }, this)
           ] }, k, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3257,
+            lineNumber: 3266,
             columnNumber: 11
           }, this))
         ]
@@ -3870,7 +3879,7 @@ function RelationshipDiagram({ lang }) {
       true,
       {
         fileName: "source.canvas.tsx",
-        lineNumber: 3208,
+        lineNumber: 3217,
         columnNumber: 7
       },
       this
@@ -3890,12 +3899,12 @@ function RelationshipDiagram({ lang }) {
         children: [
           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.heading3.fontSize, fontWeight: theme.weight.semibold, color: theme.text.primary }, children: selP.name[lang] }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3280,
+            lineNumber: 3289,
             columnNumber: 9
           }, this),
           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.subtext.fontSize, color: theme.text.secondary }, children: selP.relation[lang] }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3283,
+            lineNumber: 3292,
             columnNumber: 9
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -3912,62 +3921,62 @@ function RelationshipDiagram({ lang }) {
             false,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 3284,
+              lineNumber: 3293,
               columnNumber: 9
             },
             this
           ),
           selP.note && /* @__PURE__ */ jsxDEV(Text, { children: selP.note[lang] }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3292,
+            lineNumber: 3301,
             columnNumber: 23
           }, this),
           parentsOf(selP.id).length > 0 && /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }, children: [
             /* @__PURE__ */ jsxDEV("span", { style: { fontSize: theme.font.label.fontSize, color: theme.text.secondary }, children: L("Parents:", "\u0420\u043E\u0434\u0438\u0442\u0435\u043B\u0438:") }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3295,
+              lineNumber: 3304,
               columnNumber: 13
             }, this),
             parentsOf(selP.id).map((id) => chip(id))
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3294,
+            lineNumber: 3303,
             columnNumber: 11
           }, this),
           sibs.length > 0 && /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }, children: [
             /* @__PURE__ */ jsxDEV("span", { style: { fontSize: theme.font.label.fontSize, color: theme.text.secondary }, children: L("Brothers & sisters:", "\u0411\u0440\u0430\u0442\u044C\u044F \u0438 \u0441\u0451\u0441\u0442\u0440\u044B:") }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3301,
+              lineNumber: 3310,
               columnNumber: 13
             }, this),
             sibs.map((s) => chip(s.id, s.half ? L("(half) ", "(\u0441\u0432\u043E\u0434\u043D.) ") : ""))
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3300,
+            lineNumber: 3309,
             columnNumber: 11
           }, this),
           spousesOf(selP.id).length > 0 && /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }, children: [
             /* @__PURE__ */ jsxDEV("span", { style: { fontSize: theme.font.label.fontSize, color: theme.text.secondary }, children: L("Spouse:", "\u0421\u0443\u043F\u0440\u0443\u0433(\u0430):") }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3307,
+              lineNumber: 3316,
               columnNumber: 13
             }, this),
             spousesOf(selP.id).map((id) => chip(id))
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3306,
+            lineNumber: 3315,
             columnNumber: 11
           }, this),
           childrenOf(selP.id).length > 0 && /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }, children: [
             /* @__PURE__ */ jsxDEV("span", { style: { fontSize: theme.font.label.fontSize, color: theme.text.secondary }, children: L("Children:", "\u0414\u0435\u0442\u0438:") }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3313,
+              lineNumber: 3322,
               columnNumber: 13
             }, this),
             childrenOf(selP.id).map((id) => chip(id))
           ] }, void 0, true, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3312,
+            lineNumber: 3321,
             columnNumber: 11
           }, this)
         ]
@@ -3976,14 +3985,14 @@ function RelationshipDiagram({ lang }) {
       true,
       {
         fileName: "source.canvas.tsx",
-        lineNumber: 3269,
+        lineNumber: 3278,
         columnNumber: 7
       },
       this
     )
   ] }, void 0, true, {
     fileName: "source.canvas.tsx",
-    lineNumber: 3029,
+    lineNumber: 3038,
     columnNumber: 5
   }, this);
 }
@@ -4170,34 +4179,34 @@ function App() {
     if (status === "verified") {
       return /* @__PURE__ */ jsxDEV(Status, { tone: "success", children: lang === "en" ? "Verified" : "\u041F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0435\u043D\u043E" }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3567,
+        lineNumber: 3576,
         columnNumber: 14
       }, this);
     }
     if (status === "strong") {
       return /* @__PURE__ */ jsxDEV(Status, { tone: "accent", children: lang === "en" ? "Strong Archival Lead" : "\u0421\u0438\u043B\u044C\u043D\u0430\u044F \u0430\u0440\u0445\u0438\u0432\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F" }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3570,
+        lineNumber: 3579,
         columnNumber: 14
       }, this);
     }
     if (status === "family") {
       return /* @__PURE__ */ jsxDEV(Status, { tone: "neutral", children: lang === "en" ? "Confirmed by family" : "\u0421\u043E \u0441\u043B\u043E\u0432 \u0441\u0435\u043C\u044C\u0438" }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3573,
+        lineNumber: 3582,
         columnNumber: 14
       }, this);
     }
     if (status === "lead") {
       return /* @__PURE__ */ jsxDEV(Status, { tone: "warning", children: lang === "en" ? "Unconfirmed Lead" : "\u041A\u0430\u043D\u0434\u0438\u0434\u0430\u0442" }, void 0, false, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3576,
+        lineNumber: 3585,
         columnNumber: 14
       }, this);
     }
     return /* @__PURE__ */ jsxDEV(Status, { tone: "neutral", children: lang === "en" ? "Ancestry Tree" : "\u0414\u0435\u0440\u0435\u0432\u043E Ancestry" }, void 0, false, {
       fileName: "source.canvas.tsx",
-      lineNumber: 3578,
+      lineNumber: 3587,
       columnNumber: 12
     }, this);
   };
@@ -4218,7 +4227,7 @@ function App() {
         false,
         {
           fileName: "source.canvas.tsx",
-          lineNumber: 3585,
+          lineNumber: 3594,
           columnNumber: 9
         },
         this
@@ -4226,7 +4235,7 @@ function App() {
       p.scans.map((s) => /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 4 }, children: [
         /* @__PURE__ */ jsxDEV(Image, { src: s.src, alt: t(s.caption), caption: t(s.caption), ratio: s.ratio, fit: "contain" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3596,
+          lineNumber: 3605,
           columnNumber: 13
         }, this),
         /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: [
@@ -4234,22 +4243,22 @@ function App() {
           " \xB7 ",
           /* @__PURE__ */ jsxDEV("a", { href: s.href, target: "_blank", rel: "noreferrer", style: { color: theme.text.accent }, children: s.linkLabel ? t(s.linkLabel) : lang === "en" ? "Open on ya.ru/archive" : "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u043D\u0430 ya.ru/archive" }, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3600,
+            lineNumber: 3609,
             columnNumber: 15
           }, this)
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3597,
+          lineNumber: 3606,
           columnNumber: 13
         }, this)
       ] }, s.src, true, {
         fileName: "source.canvas.tsx",
-        lineNumber: 3595,
+        lineNumber: 3604,
         columnNumber: 11
       }, this))
     ] }, void 0, true, {
       fileName: "source.canvas.tsx",
-      lineNumber: 3584,
+      lineNumber: 3593,
       columnNumber: 7
     }, this);
   };
@@ -4286,7 +4295,7 @@ function App() {
               false,
               {
                 fileName: "source.canvas.tsx",
-                lineNumber: 3636,
+                lineNumber: 3645,
                 columnNumber: 11
               },
               this
@@ -4309,7 +4318,7 @@ function App() {
               false,
               {
                 fileName: "source.canvas.tsx",
-                lineNumber: 3646,
+                lineNumber: 3655,
                 columnNumber: 9
               },
               this
@@ -4319,7 +4328,7 @@ function App() {
           false,
           {
             fileName: "source.canvas.tsx",
-            lineNumber: 3632,
+            lineNumber: 3641,
             columnNumber: 7
           },
           this
@@ -4334,7 +4343,7 @@ function App() {
               children: [
                 /* @__PURE__ */ jsxDEV(Text, { children: lang === "en" ? "Five generations of the Shapiyev, Fedulova\u2013Kapralov, and Nikishov\u2013Zykova lines are now mapped from 1838 Chokh through Novorossiysk, Stalingrad, Volokolamsk, Moscow, and Arizona. Tap any tab above to explore the interactive family tree, WWII portraits & archival scans, or DNA clusters." : "\u041F\u044F\u0442\u044C \u043F\u043E\u043A\u043E\u043B\u0435\u043D\u0438\u0439 \u0432\u0435\u0442\u0432\u0435\u0439 \u0428\u0430\u043F\u0438\u0435\u0432\u044B\u0445, \u0424\u0435\u0434\u0443\u043B\u043E\u0432\u044B\u0445\u2013\u041A\u0430\u043F\u0440\u0430\u043B\u043E\u0432\u044B\u0445 \u0438 \u041D\u0438\u043A\u0438\u0448\u043E\u0432\u044B\u0445\u2013\u0417\u044B\u043A\u043E\u0432\u044B\u0445 \u043F\u0440\u043E\u0441\u043B\u0435\u0436\u0435\u043D\u044B \u043E\u0442 \u0427\u043E\u0445\u0430 1838 \u0433\u043E\u0434\u0430 \u0447\u0435\u0440\u0435\u0437 \u041D\u043E\u0432\u043E\u0440\u043E\u0441\u0441\u0438\u0439\u0441\u043A, \u0421\u0442\u0430\u043B\u0438\u043D\u0433\u0440\u0430\u0434, \u0412\u043E\u043B\u043E\u043A\u043E\u043B\u0430\u043C\u0441\u043A \u0438 \u041C\u043E\u0441\u043A\u0432\u0443 \u0434\u043E \u0410\u0440\u0438\u0437\u043E\u043D\u044B. \u041F\u0435\u0440\u0435\u043A\u043B\u044E\u0447\u0430\u0439\u0442\u0435 \u0432\u043A\u043B\u0430\u0434\u043A\u0438 \u0432\u044B\u0448\u0435, \u0447\u0442\u043E\u0431\u044B \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0438\u043D\u0442\u0435\u0440\u0430\u043A\u0442\u0438\u0432\u043D\u043E\u0435 \u0434\u0440\u0435\u0432\u043E, \u0444\u0440\u043E\u043D\u0442\u043E\u0432\u044B\u0435 \u0444\u043E\u0442\u043E \u0438 \u0430\u0440\u0445\u0438\u0432\u043D\u044B\u0435 \u0441\u043A\u0430\u043D\u044B \u0438\u043B\u0438 \u0433\u0440\u0430\u0444\u0438\u043A\u0438 \u0414\u041D\u041A." }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 3672,
+                  lineNumber: 3681,
                   columnNumber: 13
                 }, this),
                 /* @__PURE__ */ jsxDEV(
@@ -4370,7 +4379,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3678,
+                    lineNumber: 3687,
                     columnNumber: 13
                   },
                   this
@@ -4403,7 +4412,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3706,
+                    lineNumber: 3715,
                     columnNumber: 13
                   },
                   this
@@ -4414,14 +4423,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 3663,
+              lineNumber: 3672,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 3748,
+            lineNumber: 3757,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -4445,7 +4454,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3759,
+                    lineNumber: 3768,
                     columnNumber: 13
                   },
                   this
@@ -4472,7 +4481,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 3768,
+                    lineNumber: 3777,
                     columnNumber: 13
                   },
                   this
@@ -4483,14 +4492,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 3750,
+              lineNumber: 3759,
               columnNumber: 11
             },
             this
           )
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 3662,
+          lineNumber: 3671,
           columnNumber: 9
         }, this),
         tab === "tree" && /* @__PURE__ */ jsxDEV(
@@ -4515,7 +4524,7 @@ function App() {
               false,
               {
                 fileName: "source.canvas.tsx",
-                lineNumber: 3799,
+                lineNumber: 3808,
                 columnNumber: 13
               },
               this
@@ -4546,7 +4555,7 @@ function App() {
                       false,
                       {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 3824,
+                        lineNumber: 3833,
                         columnNumber: 19
                       },
                       this
@@ -4587,7 +4596,7 @@ function App() {
                               false,
                               {
                                 fileName: "source.canvas.tsx",
-                                lineNumber: 3858,
+                                lineNumber: 3867,
                                 columnNumber: 27
                               },
                               this
@@ -4606,7 +4615,7 @@ function App() {
                               false,
                               {
                                 fileName: "source.canvas.tsx",
-                                lineNumber: 3868,
+                                lineNumber: 3877,
                                 columnNumber: 27
                               },
                               this
@@ -4617,14 +4626,14 @@ function App() {
                         true,
                         {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 3839,
+                          lineNumber: 3848,
                           columnNumber: 25
                         },
                         this
                       );
                     }) }, void 0, false, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3834,
+                      lineNumber: 3843,
                       columnNumber: 19
                     }, this)
                   ]
@@ -4633,13 +4642,13 @@ function App() {
                 true,
                 {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 3815,
+                  lineNumber: 3824,
                   columnNumber: 17
                 },
                 this
               )) }, void 0, false, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 3813,
+                lineNumber: 3822,
                 columnNumber: 13
               }, this),
               /* @__PURE__ */ jsxDEV(
@@ -4672,7 +4681,7 @@ function App() {
                           false,
                           {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 3900,
+                            lineNumber: 3909,
                             columnNumber: 19
                           },
                           this
@@ -4696,20 +4705,20 @@ function App() {
                           true,
                           {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 3909,
+                            lineNumber: 3918,
                             columnNumber: 19
                           },
                           this
                         )
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 3899,
+                        lineNumber: 3908,
                         columnNumber: 17
                       }, this),
                       renderStatusBadge(selectedPerson.status)
                     ] }, void 0, true, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3898,
+                      lineNumber: 3907,
                       columnNumber: 15
                     }, this),
                     selectedPerson.portrait && /* @__PURE__ */ jsxDEV(
@@ -4725,7 +4734,7 @@ function App() {
                       false,
                       {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 3924,
+                        lineNumber: 3933,
                         columnNumber: 17
                       },
                       this
@@ -4743,14 +4752,14 @@ function App() {
                       false,
                       {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 3933,
+                        lineNumber: 3942,
                         columnNumber: 15
                       },
                       this
                     ),
                     selectedPerson.facts && /* @__PURE__ */ jsxDEV(Text, { children: t(selectedPerson.facts) }, void 0, false, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3942,
+                      lineNumber: 3951,
                       columnNumber: 17
                     }, this),
                     renderScans(selectedPerson),
@@ -4769,7 +4778,7 @@ function App() {
                         false,
                         {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 3952,
+                          lineNumber: 3961,
                           columnNumber: 19
                         },
                         this
@@ -4789,7 +4798,7 @@ function App() {
                             false,
                             {
                               fileName: "source.canvas.tsx",
-                              lineNumber: 3966,
+                              lineNumber: 3975,
                               columnNumber: 25
                             },
                             this
@@ -4806,7 +4815,7 @@ function App() {
                           false,
                           {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 3975,
+                            lineNumber: 3984,
                             columnNumber: 23
                           },
                           this
@@ -4825,7 +4834,7 @@ function App() {
                             false,
                             {
                               fileName: "source.canvas.tsx",
-                              lineNumber: 3988,
+                              lineNumber: 3997,
                               columnNumber: 25
                             },
                             this
@@ -4833,12 +4842,12 @@ function App() {
                         })
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 3961,
+                        lineNumber: 3970,
                         columnNumber: 19
                       }, this)
                     ] }, void 0, true, {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 3951,
+                      lineNumber: 3960,
                       columnNumber: 17
                     }, this)
                   ]
@@ -4847,14 +4856,14 @@ function App() {
                 true,
                 {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 3886,
+                  lineNumber: 3895,
                   columnNumber: 13
                 },
                 this
               )
             ] }, void 0, true, {
               fileName: "source.canvas.tsx",
-              lineNumber: 3811,
+              lineNumber: 3820,
               columnNumber: 11
             }, this)
           },
@@ -4862,7 +4871,7 @@ function App() {
           false,
           {
             fileName: "source.canvas.tsx",
-            lineNumber: 3790,
+            lineNumber: 3799,
             columnNumber: 9
           },
           this
@@ -4875,7 +4884,7 @@ function App() {
             caption: lang === "en" ? "Every parent, spouse and sibling group from the Ancestry tree and the archival dossiers. Pick a branch to see it clearly on a phone; tap any person for details." : "\u0412\u0441\u0435 \u0440\u043E\u0434\u0438\u0442\u0435\u043B\u0438, \u0441\u0443\u043F\u0440\u0443\u0433\u0438 \u0438 \u0433\u0440\u0443\u043F\u043F\u044B \u0431\u0440\u0430\u0442\u044C\u0435\u0432 \u0438 \u0441\u0435\u0441\u0442\u0451\u0440 \u0438\u0437 \u0434\u0435\u0440\u0435\u0432\u0430 Ancestry \u0438 \u0430\u0440\u0445\u0438\u0432\u043D\u044B\u0445 \u0434\u043E\u0441\u044C\u0435. \u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0442\u0432\u044C, \u0447\u0442\u043E\u0431\u044B \u0443\u0434\u043E\u0431\u043D\u043E \u0441\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0441 \u0442\u0435\u043B\u0435\u0444\u043E\u043D\u0430; \u043D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u0447\u0435\u043B\u043E\u0432\u0435\u043A\u0430, \u0447\u0442\u043E\u0431\u044B \u0443\u0432\u0438\u0434\u0435\u0442\u044C \u043F\u043E\u0434\u0440\u043E\u0431\u043D\u043E\u0441\u0442\u0438.",
             children: /* @__PURE__ */ jsxDEV(RelationshipDiagram, { lang }, void 0, false, {
               fileName: "source.canvas.tsx",
-              lineNumber: 4014,
+              lineNumber: 4023,
               columnNumber: 11
             }, this)
           },
@@ -4883,7 +4892,7 @@ function App() {
           false,
           {
             fileName: "source.canvas.tsx",
-            lineNumber: 4005,
+            lineNumber: 4014,
             columnNumber: 9
           },
           this
@@ -4910,7 +4919,7 @@ function App() {
                     false,
                     {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 4031,
+                      lineNumber: 4040,
                       columnNumber: 15
                     },
                     this
@@ -4943,14 +4952,14 @@ function App() {
                     false,
                     {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 4047,
+                      lineNumber: 4056,
                       columnNumber: 15
                     },
                     this
                   )
                 ] }, void 0, true, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4030,
+                  lineNumber: 4039,
                   columnNumber: 13
                 }, this),
                 /* @__PURE__ */ jsxDEV(
@@ -4964,7 +4973,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4089,
+                    lineNumber: 4098,
                     columnNumber: 13
                   },
                   this
@@ -4975,14 +4984,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4021,
+              lineNumber: 4030,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4103,
+            lineNumber: 4112,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -4994,7 +5003,7 @@ function App() {
               children: [
                 /* @__PURE__ */ jsxDEV(Gallery, { photos: archivalGallery, height: 420 }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4118,
+                  lineNumber: 4127,
                   columnNumber: 13
                 }, this),
                 /* @__PURE__ */ jsxDEV(
@@ -5019,7 +5028,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4120,
+                    lineNumber: 4129,
                     columnNumber: 13
                   },
                   this
@@ -5034,7 +5043,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4143,
+                    lineNumber: 4152,
                     columnNumber: 13
                   },
                   this
@@ -5051,7 +5060,7 @@ function App() {
                     false,
                     {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 4156,
+                      lineNumber: 4165,
                       columnNumber: 15
                     },
                     this
@@ -5067,14 +5076,14 @@ function App() {
                     false,
                     {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 4169,
+                      lineNumber: 4178,
                       columnNumber: 15
                     },
                     this
                   )
                 ] }, void 0, true, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4155,
+                  lineNumber: 4164,
                   columnNumber: 13
                 }, this)
               ]
@@ -5083,14 +5092,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4105,
+              lineNumber: 4114,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4184,
+            lineNumber: 4193,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -5140,14 +5149,14 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4199,
+                    lineNumber: 4208,
                     columnNumber: 13
                   },
                   this
                 ),
                 /* @__PURE__ */ jsxDEV(Callout, { tone: "info", lead: lang === "en" ? "New family leads" : "\u041D\u043E\u0432\u044B\u0435 \u0441\u0435\u043C\u0435\u0439\u043D\u044B\u0435 \u0437\u0430\u0446\u0435\u043F\u043A\u0438", children: lang === "en" ? "Kazi Maklachev's next of kin is his wife, Maklacheva (given name illegible). Omar Maklachev's next of kin is a son, Maklachev (given name illegible), living in Gunibsky district. Omar's 1943 notice names his birthplace as s. Chokh. Full transcripts: /workspace/genealogy/sources/wwii_scans_transcripts.md" : "\u0420\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0438\u043A \u041A\u0430\u0437\u0438 \u041C\u0430\u043A\u043B\u0430\u0447\u0435\u0432\u0430 \u2014 \u0436\u0435\u043D\u0430 \u041C\u0430\u043A\u043B\u0430\u0447\u0435\u0432\u0430 (\u0438\u043C\u044F \u043D\u0435\u0440\u0430\u0437\u0431\u043E\u0440\u0447\u0438\u0432\u043E). \u0420\u043E\u0434\u0441\u0442\u0432\u0435\u043D\u043D\u0438\u043A \u041E\u043C\u0430\u0440\u0430 \u041C\u0430\u043A\u043B\u0430\u0447\u0435\u0432\u0430 \u2014 \u0441\u044B\u043D \u041C\u0430\u043A\u043B\u0430\u0447\u0435\u0432 (\u0438\u043C\u044F \u043D\u0435\u0440\u0430\u0437\u0431\u043E\u0440\u0447\u0438\u0432\u043E), \u0413\u0443\u043D\u0438\u0431\u0441\u043A\u0438\u0439 \u0440\u0430\u0439\u043E\u043D. \u0412 \u0438\u0437\u0432\u0435\u0449\u0435\u043D\u0438\u0438 1943 \u0433. \u043C\u0435\u0441\u0442\u043E\u043C \u0440\u043E\u0436\u0434\u0435\u043D\u0438\u044F \u041E\u043C\u0430\u0440\u0430 \u043D\u0430\u0437\u0432\u0430\u043D\u043E \u0441. \u0427\u043E\u0445. \u041F\u043E\u043B\u043D\u044B\u0435 \u0440\u0430\u0441\u0448\u0438\u0444\u0440\u043E\u0432\u043A\u0438: /workspace/genealogy/sources/wwii_scans_transcripts.md" }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4248,
+                  lineNumber: 4257,
                   columnNumber: 13
                 }, this)
               ]
@@ -5156,14 +5165,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4186,
+              lineNumber: 4195,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4255,
+            lineNumber: 4264,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -5184,7 +5193,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4270,
+                    lineNumber: 4279,
                     columnNumber: 13
                   },
                   this
@@ -5207,34 +5216,34 @@ function App() {
                           t(rec.title)
                         ] }, void 0, true, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4291,
+                          lineNumber: 4300,
                           columnNumber: 19
                         }, this),
                         /* @__PURE__ */ jsxDEV(Status, { tone: rec.tone, children: t(rec.status) }, void 0, false, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4294,
+                          lineNumber: 4303,
                           columnNumber: 19
                         }, this)
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4290,
+                        lineNumber: 4299,
                         columnNumber: 17
                       }, this),
                       /* @__PURE__ */ jsxDEV(Grid, { columns: 2, children: [
                         /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 10 }, children: [
                           rec.images.map((s) => /* @__PURE__ */ jsxDEV(Image, { src: s.src, alt: t(s.alt), caption: t(s.alt), ratio: s.ratio, fit: "contain" }, rec.id + s.src, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4299,
+                            lineNumber: 4308,
                             columnNumber: 23
                           }, this)),
                           rec.images.length === 0 && rec.noImage && /* @__PURE__ */ jsxDEV(Text, { children: t(rec.noImage) }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4302,
+                            lineNumber: 4311,
                             columnNumber: 23
                           }, this)
                         ] }, void 0, true, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4297,
+                          lineNumber: 4306,
                           columnNumber: 19
                         }, this),
                         /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 10 }, children: [
@@ -5250,16 +5259,16 @@ function App() {
                                       i > 0 && " \xB7 ",
                                       /* @__PURE__ */ jsxDEV("a", { href: l.href, target: "_blank", rel: "noreferrer", style: { color: theme.text.accent }, children: l.label }, void 0, false, {
                                         fileName: "source.canvas.tsx",
-                                        lineNumber: 4318,
+                                        lineNumber: 4327,
                                         columnNumber: 41
                                       }, this)
                                     ] }, l.href, true, {
                                       fileName: "source.canvas.tsx",
-                                      lineNumber: 4316,
+                                      lineNumber: 4325,
                                       columnNumber: 39
                                     }, this)) }, void 0, false, {
                                       fileName: "source.canvas.tsx",
-                                      lineNumber: 4314,
+                                      lineNumber: 4323,
                                       columnNumber: 35
                                     }, this)
                                   }
@@ -5270,14 +5279,14 @@ function App() {
                             false,
                             {
                               fileName: "source.canvas.tsx",
-                              lineNumber: 4306,
+                              lineNumber: 4315,
                               columnNumber: 21
                             },
                             this
                           ),
                           /* @__PURE__ */ jsxDEV(Text, { children: lang === "en" ? rec.en : rec.ru }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4330,
+                            lineNumber: 4339,
                             columnNumber: 21
                           }, this),
                           rec.people.length > 0 && /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 }, children: rec.people.map((pid) => {
@@ -5297,24 +5306,24 @@ function App() {
                               false,
                               {
                                 fileName: "source.canvas.tsx",
-                                lineNumber: 4337,
+                                lineNumber: 4346,
                                 columnNumber: 29
                               },
                               this
                             );
                           }) }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4332,
+                            lineNumber: 4341,
                             columnNumber: 23
                           }, this)
                         ] }, void 0, true, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4305,
+                          lineNumber: 4314,
                           columnNumber: 19
                         }, this)
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4296,
+                        lineNumber: 4305,
                         columnNumber: 17
                       }, this)
                     ]
@@ -5323,7 +5332,7 @@ function App() {
                   true,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4280,
+                    lineNumber: 4289,
                     columnNumber: 15
                   },
                   this
@@ -5334,14 +5343,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4257,
+              lineNumber: 4266,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4356,
+            lineNumber: 4365,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -5362,7 +5371,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4371,
+                    lineNumber: 4380,
                     columnNumber: 13
                   },
                   this
@@ -5385,27 +5394,27 @@ function App() {
                           t(rec.title)
                         ] }, void 0, true, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4392,
+                          lineNumber: 4401,
                           columnNumber: 19
                         }, this),
                         /* @__PURE__ */ jsxDEV(Status, { tone: "accent", children: lang === "en" ? "Strong Archival Lead" : "\u0421\u0438\u043B\u044C\u043D\u0430\u044F \u0430\u0440\u0445\u0438\u0432\u043D\u0430\u044F \u0432\u0435\u0440\u0441\u0438\u044F" }, void 0, false, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4395,
+                          lineNumber: 4404,
                           columnNumber: 19
                         }, this)
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4391,
+                        lineNumber: 4400,
                         columnNumber: 17
                       }, this),
                       /* @__PURE__ */ jsxDEV(Grid, { columns: 2, children: [
                         /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 10 }, children: rec.scans.map((s) => /* @__PURE__ */ jsxDEV(Image, { src: s.src, alt: t(s.alt), ratio: s.ratio, fit: "contain" }, s.src, false, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4400,
+                          lineNumber: 4409,
                           columnNumber: 23
                         }, this)) }, void 0, false, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4398,
+                          lineNumber: 4407,
                           columnNumber: 19
                         }, this),
                         /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexDirection: "column", gap: 10 }, children: [
@@ -5419,24 +5428,24 @@ function App() {
                                   value: /* @__PURE__ */ jsxDEV("span", { children: [
                                     /* @__PURE__ */ jsxDEV("a", { href: rec.href, target: "_blank", rel: "noreferrer", style: { color: theme.text.accent }, children: rec.href.replace("https://", "") }, void 0, false, {
                                       fileName: "source.canvas.tsx",
-                                      lineNumber: 4411,
+                                      lineNumber: 4420,
                                       columnNumber: 31
                                     }, this),
                                     rec.href2 && /* @__PURE__ */ jsxDEV(Fragment, { children: [
                                       " \xB7 ",
                                       /* @__PURE__ */ jsxDEV("a", { href: rec.href2, target: "_blank", rel: "noreferrer", style: { color: theme.text.accent }, children: rec.href2.replace("https://", "") }, void 0, false, {
                                         fileName: "source.canvas.tsx",
-                                        lineNumber: 4417,
+                                        lineNumber: 4426,
                                         columnNumber: 35
                                       }, this)
                                     ] }, void 0, true, {
                                       fileName: "source.canvas.tsx",
-                                      lineNumber: 4415,
+                                      lineNumber: 4424,
                                       columnNumber: 33
                                     }, this)
                                   ] }, void 0, true, {
                                     fileName: "source.canvas.tsx",
-                                    lineNumber: 4410,
+                                    lineNumber: 4419,
                                     columnNumber: 29
                                   }, this)
                                 }
@@ -5446,14 +5455,14 @@ function App() {
                             false,
                             {
                               fileName: "source.canvas.tsx",
-                              lineNumber: 4404,
+                              lineNumber: 4413,
                               columnNumber: 21
                             },
                             this
                           ),
                           /* @__PURE__ */ jsxDEV(Text, { children: lang === "en" ? rec.en : rec.ru }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4427,
+                            lineNumber: 4436,
                             columnNumber: 21
                           }, this),
                           rec.people.length > 0 && /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 }, children: rec.people.map((pid) => {
@@ -5473,24 +5482,24 @@ function App() {
                               false,
                               {
                                 fileName: "source.canvas.tsx",
-                                lineNumber: 4434,
+                                lineNumber: 4443,
                                 columnNumber: 29
                               },
                               this
                             );
                           }) }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4429,
+                            lineNumber: 4438,
                             columnNumber: 23
                           }, this)
                         ] }, void 0, true, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4403,
+                          lineNumber: 4412,
                           columnNumber: 19
                         }, this)
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4397,
+                        lineNumber: 4406,
                         columnNumber: 17
                       }, this)
                     ]
@@ -5499,7 +5508,7 @@ function App() {
                   true,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4381,
+                    lineNumber: 4390,
                     columnNumber: 15
                   },
                   this
@@ -5510,14 +5519,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4358,
+              lineNumber: 4367,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4453,
+            lineNumber: 4462,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -5554,7 +5563,7 @@ function App() {
                 false,
                 {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4468,
+                  lineNumber: 4477,
                   columnNumber: 13
                 },
                 this
@@ -5564,14 +5573,14 @@ function App() {
             false,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4455,
+              lineNumber: 4464,
               columnNumber: 11
             },
             this
           )
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 4020,
+          lineNumber: 4029,
           columnNumber: 9
         }, this),
         tab === "dna" && /* @__PURE__ */ jsxDEV(Fragment, { children: [
@@ -5593,19 +5602,19 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4516,
+                    lineNumber: 4525,
                     columnNumber: 15
                   },
                   this
                 ),
                 /* @__PURE__ */ jsxDEV(Bars, { bars: regionBars, emphasis: 0 }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4521,
+                  lineNumber: 4530,
                   columnNumber: 15
                 }, this)
               ] }, void 0, true, {
                 fileName: "source.canvas.tsx",
-                lineNumber: 4515,
+                lineNumber: 4524,
                 columnNumber: 13
               }, this)
             },
@@ -5613,14 +5622,14 @@ function App() {
             false,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4506,
+              lineNumber: 4515,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4525,
+            lineNumber: 4534,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -5645,7 +5654,7 @@ function App() {
                 false,
                 {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4536,
+                  lineNumber: 4545,
                   columnNumber: 15
                 },
                 this
@@ -5653,7 +5662,7 @@ function App() {
               children: [
                 /* @__PURE__ */ jsxDEV(Bars, { bars: matchBars, emphasis: 0 }, void 0, false, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4548,
+                  lineNumber: 4557,
                   columnNumber: 13
                 }, this),
                 /* @__PURE__ */ jsxDEV(
@@ -5667,20 +5676,20 @@ function App() {
                       m.cm + " cM (" + m.pct + ")",
                       m.cluster === "chokh" ? /* @__PURE__ */ jsxDEV(Status, { tone: "accent", children: lang === "en" ? "Chokh\u2013Dagestan" : "\u0427\u043E\u0445\u2013\u0414\u0430\u0433\u0435\u0441\u0442\u0430\u043D" }, void 0, false, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4562,
+                        lineNumber: 4571,
                         columnNumber: 19
                       }, this) : /* @__PURE__ */ jsxDEV(Status, { tone: "neutral", children: lang === "en" ? "Maternal Zykov" : "\u0417\u044B\u043A\u043E\u0432" }, void 0, false, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4564,
+                        lineNumber: 4573,
                         columnNumber: 19
                       }, this),
                       m.outreach === "delivered" ? /* @__PURE__ */ jsxDEV(Status, { tone: "success", children: lang === "en" ? "Delivered" : "\u0414\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u043E" }, void 0, false, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4567,
+                        lineNumber: 4576,
                         columnNumber: 19
                       }, this) : /* @__PURE__ */ jsxDEV(Status, { tone: "neutral", children: lang === "en" ? "Queued" : "\u0412 \u0440\u0435\u0437\u0435\u0440\u0432\u0435" }, void 0, false, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4569,
+                        lineNumber: 4578,
                         columnNumber: 19
                       }, this),
                       (m.outreachTime ? t(m.outreachTime) + " \xB7 " : "") + t(m.notes)
@@ -5690,7 +5699,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4550,
+                    lineNumber: 4559,
                     columnNumber: 13
                   },
                   this
@@ -5701,14 +5710,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4527,
+              lineNumber: 4536,
               columnNumber: 11
             },
             this
           )
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 4505,
+          lineNumber: 4514,
           columnNumber: 9
         }, this),
         tab === "directory" && /* @__PURE__ */ jsxDEV(Fragment, { children: [
@@ -5736,7 +5745,7 @@ function App() {
                     false,
                     {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 4591,
+                      lineNumber: 4600,
                       columnNumber: 15
                     },
                     this
@@ -5756,14 +5765,14 @@ function App() {
                     false,
                     {
                       fileName: "source.canvas.tsx",
-                      lineNumber: 4601,
+                      lineNumber: 4610,
                       columnNumber: 15
                     },
                     this
                   )
                 ] }, void 0, true, {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4590,
+                  lineNumber: 4599,
                   columnNumber: 13
                 }, this),
                 /* @__PURE__ */ jsxDEV(
@@ -5778,7 +5787,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4612,
+                    lineNumber: 4621,
                     columnNumber: 13
                   },
                   this
@@ -5813,7 +5822,7 @@ function App() {
                         false,
                         {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4632,
+                          lineNumber: 4641,
                           columnNumber: 17
                         },
                         this
@@ -5828,7 +5837,7 @@ function App() {
                   false,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4623,
+                    lineNumber: 4632,
                     columnNumber: 13
                   },
                   this
@@ -5848,30 +5857,30 @@ function App() {
                     children: [
                       /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.caption.fontSize, color: theme.text.secondary }, children: lang === "en" ? "Tap a name in the table to open that person's card and archival scans here." : "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043D\u0430 \u0438\u043C\u044F \u0432 \u0442\u0430\u0431\u043B\u0438\u0446\u0435, \u0447\u0442\u043E\u0431\u044B \u043E\u0442\u043A\u0440\u044B\u0442\u044C \u0437\u0434\u0435\u0441\u044C \u043A\u0430\u0440\u0442\u043E\u0447\u043A\u0443 \u043F\u0435\u0440\u0441\u043E\u043D\u044B \u0438 \u0430\u0440\u0445\u0438\u0432\u043D\u044B\u0435 \u0441\u043A\u0430\u043D\u044B." }, void 0, false, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4668,
+                        lineNumber: 4677,
                         columnNumber: 15
                       }, this),
                       /* @__PURE__ */ jsxDEV("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10, flexWrap: "wrap" }, children: [
                         /* @__PURE__ */ jsxDEV("div", { children: [
                           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.heading3.fontSize, fontWeight: theme.weight.semibold, color: theme.text.primary }, children: t(selectedPerson.name) }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4675,
+                            lineNumber: 4684,
                             columnNumber: 19
                           }, this),
                           /* @__PURE__ */ jsxDEV("div", { style: { fontSize: theme.font.subtext.fontSize, color: theme.text.secondary, marginTop: 2 }, children: t(selectedPerson.relation) }, void 0, false, {
                             fileName: "source.canvas.tsx",
-                            lineNumber: 4678,
+                            lineNumber: 4687,
                             columnNumber: 19
                           }, this)
                         ] }, void 0, true, {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4674,
+                          lineNumber: 4683,
                           columnNumber: 17
                         }, this),
                         renderStatusBadge(selectedPerson.status)
                       ] }, void 0, true, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4673,
+                        lineNumber: 4682,
                         columnNumber: 15
                       }, this),
                       selectedPerson.portrait && /* @__PURE__ */ jsxDEV(
@@ -5888,7 +5897,7 @@ function App() {
                         false,
                         {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4685,
+                          lineNumber: 4694,
                           columnNumber: 17
                         },
                         this
@@ -5906,14 +5915,14 @@ function App() {
                         false,
                         {
                           fileName: "source.canvas.tsx",
-                          lineNumber: 4694,
+                          lineNumber: 4703,
                           columnNumber: 15
                         },
                         this
                       ),
                       selectedPerson.facts && /* @__PURE__ */ jsxDEV(Text, { children: t(selectedPerson.facts) }, void 0, false, {
                         fileName: "source.canvas.tsx",
-                        lineNumber: 4701,
+                        lineNumber: 4710,
                         columnNumber: 40
                       }, this),
                       renderScans(selectedPerson)
@@ -5923,7 +5932,7 @@ function App() {
                   true,
                   {
                     fileName: "source.canvas.tsx",
-                    lineNumber: 4657,
+                    lineNumber: 4666,
                     columnNumber: 13
                   },
                   this
@@ -5934,14 +5943,14 @@ function App() {
             true,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4581,
+              lineNumber: 4590,
               columnNumber: 11
             },
             this
           ),
           /* @__PURE__ */ jsxDEV(Divider, {}, void 0, false, {
             fileName: "source.canvas.tsx",
-            lineNumber: 4706,
+            lineNumber: 4715,
             columnNumber: 11
           }, this),
           /* @__PURE__ */ jsxDEV(
@@ -6050,7 +6059,7 @@ function App() {
                 false,
                 {
                   fileName: "source.canvas.tsx",
-                  lineNumber: 4717,
+                  lineNumber: 4726,
                   columnNumber: 13
                 },
                 this
@@ -6060,19 +6069,19 @@ function App() {
             false,
             {
               fileName: "source.canvas.tsx",
-              lineNumber: 4708,
+              lineNumber: 4717,
               columnNumber: 11
             },
             this
           )
         ] }, void 0, true, {
           fileName: "source.canvas.tsx",
-          lineNumber: 4580,
+          lineNumber: 4589,
           columnNumber: 9
         }, this),
         /* @__PURE__ */ jsxDEV(BackToTop, { label: lang === "en" ? "Back to top" : "\u041D\u0430\u0432\u0435\u0440\u0445" }, void 0, false, {
           fileName: "source.canvas.tsx",
-          lineNumber: 4815,
+          lineNumber: 4824,
           columnNumber: 7
         }, this)
       ]
@@ -6081,7 +6090,7 @@ function App() {
     true,
     {
       fileName: "source.canvas.tsx",
-      lineNumber: 3611,
+      lineNumber: 3620,
       columnNumber: 5
     },
     this
